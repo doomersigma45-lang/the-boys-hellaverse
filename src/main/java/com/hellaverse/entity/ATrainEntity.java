@@ -28,7 +28,7 @@ import net.minecraft.world.phys.Vec3;
 
 /**
  * A-Train (The Boys). Neutro: revida quem o atacar e ataca mobs hostis. Velocista: efeito speedster V
- * (compound_v:speedster) e velocidade enorme; ao atropelar em corrida o alvo ou um mob hostil, causa 50 de dano.
+ * (compound_v:speedster) e velocidade enorme; ao atropelar em corrida qualquer mob (ou o alvo, inclusive jogador), causa 50 de dano.
  */
 public class ATrainEntity extends PathfinderMob {
     public static final double MAX_HEALTH = 75.0D;
@@ -80,7 +80,7 @@ public class ATrainEntity extends PathfinderMob {
         level.sendParticles(ParticleTypes.CLOUD, getX(), getY() + 0.1D, getZ(), 2, 0.2D, 0.05D, 0.2D, 0.02D);
         for (LivingEntity victim : level.getEntitiesOfClass(LivingEntity.class,
                 getBoundingBox().inflate(0.4D, 0.1D, 0.4D), e -> e != this && e.isAlive()
-                        && (e == getTarget() || e instanceof Enemy))) {
+                        && (e == getTarget() || e instanceof Mob))) {
             Integer last = lastRoadkill.get(victim.getUUID());
             if (last != null && tickCount - last < HIT_COOLDOWN_TICKS) {
                 continue;

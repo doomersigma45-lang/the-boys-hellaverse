@@ -203,7 +203,7 @@ Neutro e passivo: só revida quem o atacar. Skin própria.
 ## A-Train
 - **HP 75**, dano 20, neutro: revida quem o atacar e ataca mobs hostis. Efeito `compound_v:speedster` V e velocidade
   base de 0,6 (o dobro de um jogador correndo), persegue o alvo a 1,5x. Skin própria (braço fino).
-- **Atropelamento**: correndo (mais de ~7 blocos/s), qualquer atropelamento do alvo atual ou de um mob hostil causa
+- **Atropelamento**: correndo (mais de ~7 blocos/s), atropelar **qualquer mob** (hostil, passivo, de outros mods) ou o alvo atual (inclusive jogador) causa
   **50 de dano** e empurra o mob, no máximo uma vez por segundo por mob. Deixa um rastro de nuvem ao correr.
 
 ## Emberlynn Pinkle

@@ -1,7 +1,9 @@
 package com.hellaverse.registry;
 
 import com.hellaverse.HellaverseMod;
+import com.hellaverse.entity.ATrainEntity;
 import com.hellaverse.entity.AdamEntity;
+import com.hellaverse.entity.EmberlynnPinkleEntity;
 import com.hellaverse.entity.AlastorEntity;
 import com.hellaverse.entity.AsmodeusEntity;
 import com.hellaverse.entity.BeelzebubEntity;
@@ -187,6 +189,18 @@ public final class ModEntities {
                     .updateInterval(10)
                     .build(HellaverseMod.MODID + ":pink_magic"));
 
+    public static final RegistryObject<EntityType<ATrainEntity>> A_TRAIN = ENTITY_TYPES.register("a_train",
+            () -> EntityType.Builder.of(ATrainEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":a_train"));
+
+    public static final RegistryObject<EntityType<EmberlynnPinkleEntity>> EMBERLYNN_PINKLE = ENTITY_TYPES.register("emberlynn_pinkle",
+            () -> EntityType.Builder.of(EmberlynnPinkleEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(10)
+                    .build(HellaverseMod.MODID + ":emberlynn_pinkle"));
+
     public static final RegistryObject<EntityType<RocketEntity>> ROCKET = ENTITY_TYPES.register("rocket",
             () -> EntityType.Builder.<RocketEntity>of(RocketEntity::new, MobCategory.MISC)
                     .sized(0.4F, 0.4F)
@@ -218,6 +232,8 @@ public final class ModEntities {
         event.put(BOMBSIGHT.get(), BombsightEntity.createAttributes().build());
         event.put(RYAN.get(), RyanEntity.createAttributes().build());
         event.put(OCTAVIA.get(), OctaviaEntity.createAttributes().build());
+        event.put(A_TRAIN.get(), ATrainEntity.createAttributes().build());
+        event.put(EMBERLYNN_PINKLE.get(), EmberlynnPinkleEntity.createAttributes().build());
         event.put(ADAM.get(), AdamEntity.createAttributes().build());
         event.put(SOLDIER_BOY.get(), SoldierBoyEntity.createAttributes().build());
     }

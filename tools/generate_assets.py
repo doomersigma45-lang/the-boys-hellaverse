@@ -253,7 +253,8 @@ def gen_lang():
                         ("adam", "Adam"), ("soldier_boy", "Soldier Boy"),
                         ("lamplighter", "Lamplighter"), ("cherri_bomb", "Cherri Bomb"),
                         ("alastor", "Alastor"), ("frenchie", "Frenchie"), ("moxxie", "Moxxie"), ("asmodeus", "Asmodeus"), ("vox", "Vox"), ("stormfront", "Stormfront"), ("beelzebub", "Beelzebub"), ("billy_butcher", "Billy Butcher"), ("blitzo", "Blitzo"), ("satan", "Satan"), ("bombsight", "Bombsight"),
-                        ("ryan", "Ryan"), ("octavia", "Octavia")):
+                        ("ryan", "Ryan"), ("octavia", "Octavia"),
+                        ("a_train", "A-Train"), ("emberlynn_pinkle", "Emberlynn Pinkle")):
         en[f"entity.{MOD}.{ent}"] = label
         pt[f"entity.{MOD}.{ent}"] = label
         en[f"item.{MOD}.{ent}_spawn_egg"] = f"{label} Spawn Egg"
@@ -358,7 +359,7 @@ def gen_tags():
 
 
 # Personagens com skin propria (textures/entity/<nome>.png e mantida a mao, nao e gerada aqui).
-CHARACTERS = ("black_noir", "homelander", "kimiko", "web_weaver", "adam", "soldier_boy", "lamplighter", "cherri_bomb", "alastor", "frenchie", "moxxie", "asmodeus", "vox", "stormfront", "beelzebub", "billy_butcher", "blitzo", "satan", "bombsight", "ryan", "octavia")
+CHARACTERS = ("black_noir", "homelander", "kimiko", "web_weaver", "adam", "soldier_boy", "lamplighter", "cherri_bomb", "alastor", "frenchie", "moxxie", "asmodeus", "vox", "stormfront", "beelzebub", "billy_butcher", "blitzo", "satan", "bombsight", "ryan", "octavia", "a_train", "emberlynn_pinkle")
 
 
 def gen_characters():

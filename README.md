@@ -200,6 +200,17 @@ Neutro e passivo: só revida quem o atacar. Skin própria.
   30 de dano; recarga de 8 s.
 - **Magia rosa**: projétil de energia rosa (8 de dano mágico, ignora armadura), até 28 blocos.
 
+## A-Train
+- **HP 75**, dano 20, neutro: revida quem o atacar e ataca mobs hostis. Efeito `compound_v:speedster` V e velocidade
+  base de 0,6 (o dobro de um jogador correndo), persegue o alvo a 1,5x. Skin própria (braço fino).
+- **Atropelamento**: correndo (mais de ~7 blocos/s), qualquer atropelamento do alvo atual ou de um mob hostil causa
+  **50 de dano** e empurra o mob, no máximo uma vez por segundo por mob. Deixa um rastro de nuvem ao correr.
+
+## Emberlynn Pinkle
+- **HP 14**, dano 1, neutra: só revida quem a atacar. Skin própria (braço fino).
+- O **colar** a deixa imune a projéteis (flechas, balas, foguetes, bolas de fogo...) e cada projétil detido gera um
+  **campo de força amarelo** (bolha de partículas) em volta dela.
+
 ## Armas e munições
 
 Na aba criativa (e por receita de craft). Cada tiro gasta 1 munição do tipo da arma, que fica no inventário (ou na mão secundária). No criativo não gasta. Armas automáticas atiram enquanto o botão direito estiver pressionado.

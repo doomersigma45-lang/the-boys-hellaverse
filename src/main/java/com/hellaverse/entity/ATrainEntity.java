@@ -20,14 +20,12 @@ import net.minecraft.world.entity.ai.goal.MeleeAttackGoal;
 import net.minecraft.world.entity.ai.goal.RandomLookAroundGoal;
 import net.minecraft.world.entity.ai.goal.WaterAvoidingRandomStrollGoal;
 import net.minecraft.world.entity.ai.goal.target.HurtByTargetGoal;
-import net.minecraft.world.entity.ai.goal.target.NearestAttackableTargetGoal;
-import net.minecraft.world.entity.monster.Enemy;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.Vec3;
 
 /**
- * A-Train (The Boys). Neutro: revida quem o atacar e ataca mobs hostis. Velocista: efeito speedster V
+ * A-Train (The Boys). Neutro: so revida quem o atacar (correndo ou nao, nao sai atacando ninguem). Velocista: efeito speedster V
  * (compound_v:speedster) e velocidade enorme; ao atropelar em corrida qualquer mob (ou o alvo, inclusive jogador), causa 50 de dano.
  */
 public class ATrainEntity extends PathfinderMob {
@@ -62,8 +60,6 @@ public class ATrainEntity extends PathfinderMob {
         goalSelector.addGoal(7, new RandomLookAroundGoal(this));
 
         targetSelector.addGoal(1, new HurtByTargetGoal(this));
-        targetSelector.addGoal(2, new NearestAttackableTargetGoal<>(this, Mob.class, 10, true, false,
-                target -> target instanceof Enemy));
     }
 
     @Override

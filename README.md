@@ -211,6 +211,17 @@ Neutro e passivo: só revida quem o atacar. Skin própria.
 - O **colar** a deixa imune a projéteis (flechas, balas, foguetes, bolas de fogo...) e cada projétil detido gera um
   **campo de força amarelo** (bolha de partículas) em volta dela.
 
+## The Deep
+- **HP 67**, dano 13, **neutro**: só revida quem o atacar. Skin própria (HD 128x128).
+- **Nada** muito rápido (nadar x2,5), respira debaixo d'água e tem o efeito `compound_v:deep`.
+- **Afogados**: em combate invoca 3 afogados a cada 15 s (no máximo 6 ativos), que atacam o alvo.
+- **Golfinhos**: na água, monta um golfinho livre por perto e o usa para perseguir o alvo.
+
+## Carmilla
+- **HP 100**, dano 24, **neutra**: só revida quem a atacar. Skin própria (braço fino).
+- **Chute**: 24 de dano + empurrão e **desarma** (derruba o item da mão principal, que pode ser pego de volta após 2 s); a cada 4 s.
+- **Grandes saltos** em direção ao alvo e **arremesso**: lança o oponente para longe (6 de dano), a cada 9 s.
+
 ## Armas e munições
 
 Na aba criativa (e por receita de craft). Cada tiro gasta 1 munição do tipo da arma, que fica no inventário (ou na mão secundária). No criativo não gasta. Armas automáticas atiram enquanto o botão direito estiver pressionado.

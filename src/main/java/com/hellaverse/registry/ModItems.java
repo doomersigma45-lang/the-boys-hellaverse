@@ -102,6 +102,11 @@ public final class ModItems {
     public static final RegistryObject<Item> EMBERLYNN_PINKLE_SPAWN_EGG = ITEMS.register("emberlynn_pinkle_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.EMBERLYNN_PINKLE, 0xF4B6D2, 0xFFD21F, new Item.Properties()));
 
+    public static final RegistryObject<Item> THE_DEEP_SPAWN_EGG = ITEMS.register("the_deep_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.THE_DEEP, 0x1B4F72, 0x76D7C4, new Item.Properties()));
+    public static final RegistryObject<Item> CARMILLA_SPAWN_EGG = ITEMS.register("carmilla_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.CARMILLA, 0x4A1520, 0xC0392B, new Item.Properties()));
+
     /** Isqueiro do Lamplighter: funciona como isqueiro de pederneira. */
     public static final RegistryObject<Item> LIGHTER = ITEMS.register("lighter",
             () -> new FlintAndSteelItem(new Item.Properties().stacksTo(1).durability(256)));

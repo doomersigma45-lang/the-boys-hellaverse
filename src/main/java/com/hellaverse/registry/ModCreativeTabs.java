@@ -49,6 +49,8 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.OCTAVIA_SPAWN_EGG.get());
                         output.accept(ModItems.A_TRAIN_SPAWN_EGG.get());
                         output.accept(ModItems.EMBERLYNN_PINKLE_SPAWN_EGG.get());
+                        output.accept(ModItems.THE_DEEP_SPAWN_EGG.get());
+                        output.accept(ModItems.CARMILLA_SPAWN_EGG.get());
                         output.accept(ModItems.ALASTOR_SPAWN_EGG.get());
                         output.accept(ModItems.ALASTOR_STAFF.get());
                         for (var weapon : new net.minecraft.world.item.Item[] {

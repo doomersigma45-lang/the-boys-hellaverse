@@ -232,7 +232,20 @@ Neutro e passivo: só revida quem o atacar. Skin própria.
 
 ## Queen Maeve
 - **HP 345**, dano 35 (com a espada de ferro), **neutra**: só revida quem a atacar. Skin própria (braço fino).
+- **Imune a projéteis** (quem atirou vira alvo) e tem o efeito `compound_v:berserker`.
 - **Soco** de 35 de dano que **arremessa** o oponente para trás (a cada 3 s) e **arremesso** do oponente para longe (10 de dano, a cada 9 s).
+
+## Velvette
+- **HP 120**, dano 13, **neutra**: só revida quem a atacar. Skin própria (braço fino).
+- Mais rápida que um jogador (velocidade 0,4), **desvia de 75% dos projéteis** (dá um passo para o lado) e solta **leques de 6 flechas** no oponente.
+
+## Fizz
+- **HP 20**, dano 2,5, **neutro**: só revida quem o atacar. Skin própria (braço fino).
+- **Estica o braço** até o alvo (feixe de partículas, 3 a 14 blocos): fere e **puxa** o oponente para perto, a cada 3 s.
+
+## Firecracker
+- **HP 55**, dano 10, **neutra**: só revida quem a atacar. Skin própria.
+- **Quebra vidro e portas** que estiverem no caminho até o alvo e tem o efeito `compound_v_tweaks:firecracker`.
 
 ## Armas e munições
 

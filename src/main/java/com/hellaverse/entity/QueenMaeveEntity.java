@@ -9,7 +9,10 @@ import net.minecraft.sounds.SoundEvents;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.DifficultyInstance;
 import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.tags.DamageTypeTags;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.projectile.Projectile;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.MobSpawnType;
@@ -66,6 +69,27 @@ public class QueenMaeveEntity extends PathfinderMob {
         goalSelector.addGoal(7, new RandomLookAroundGoal(this));
 
         targetSelector.addGoal(1, new HurtByTargetGoal(this));
+    }
+
+    @Override
+    protected void customServerAiStep() {
+        super.customServerAiStep();
+        if (tickCount % 40 == 0) {
+            PermanentEffects.grant(this, PermanentEffects.lookup("compound_v", "berserker"), 0);
+        }
+    }
+
+    /** Imune a projeteis; quem atirou vira alvo. */
+    @Override
+    public boolean hurt(DamageSource source, float amount) {
+        if (source.is(DamageTypeTags.IS_PROJECTILE) || source.getDirectEntity() instanceof Projectile) {
+            if (source.getEntity() instanceof LivingEntity attacker && attacker != this
+                    && !(attacker instanceof Player p && (p.isCreative() || p.isSpectator()))) {
+                setTarget(attacker);
+            }
+            return false;
+        }
+        return super.hurt(source, amount);
     }
 
     @Nullable

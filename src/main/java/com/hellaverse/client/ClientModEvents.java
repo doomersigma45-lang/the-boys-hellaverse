@@ -78,6 +78,12 @@ public final class ClientModEvents {
         event.registerEntityRenderer(ModEntities.GOLD_BAR.get(), ThrownItemRenderer::new);
         event.registerEntityRenderer(ModEntities.QUEEN_MAEVE.get(),
                 context -> new SimpleHumanoidRenderer<>(context, "queen_maeve", true));
+        event.registerEntityRenderer(ModEntities.VELVETTE.get(),
+                context -> new SimpleHumanoidRenderer<>(context, "velvette", true));
+        event.registerEntityRenderer(ModEntities.FIZZ.get(),
+                context -> new SimpleHumanoidRenderer<>(context, "fizz", true));
+        event.registerEntityRenderer(ModEntities.FIRECRACKER.get(),
+                context -> new SimpleHumanoidRenderer<>(context, "firecracker"));
         event.registerEntityRenderer(ModEntities.ROCKET.get(), ThrownItemRenderer::new);
         event.registerEntityRenderer(ModEntities.WEB_WEAVER.get(),
                 context -> new SimpleHumanoidRenderer<>(context, "web_weaver"));

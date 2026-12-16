@@ -4,7 +4,10 @@ import com.hellaverse.HellaverseMod;
 import com.hellaverse.entity.ATrainEntity;
 import com.hellaverse.entity.AdamEntity;
 import com.hellaverse.entity.CarmillaEntity;
+import com.hellaverse.entity.FirecrackerEntity;
+import com.hellaverse.entity.FizzEntity;
 import com.hellaverse.entity.GoldBarEntity;
+import com.hellaverse.entity.VelvetteEntity;
 import com.hellaverse.entity.MammonEntity;
 import com.hellaverse.entity.QueenMaeveEntity;
 import com.hellaverse.entity.ValentinoEntity;
@@ -244,6 +247,24 @@ public final class ModEntities {
                     .clientTrackingRange(16)
                     .build(HellaverseMod.MODID + ":queen_maeve"));
 
+    public static final RegistryObject<EntityType<VelvetteEntity>> VELVETTE = ENTITY_TYPES.register("velvette",
+            () -> EntityType.Builder.of(VelvetteEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":velvette"));
+
+    public static final RegistryObject<EntityType<FizzEntity>> FIZZ = ENTITY_TYPES.register("fizz",
+            () -> EntityType.Builder.of(FizzEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":fizz"));
+
+    public static final RegistryObject<EntityType<FirecrackerEntity>> FIRECRACKER = ENTITY_TYPES.register("firecracker",
+            () -> EntityType.Builder.of(FirecrackerEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":firecracker"));
+
     public static final RegistryObject<EntityType<RocketEntity>> ROCKET = ENTITY_TYPES.register("rocket",
             () -> EntityType.Builder.<RocketEntity>of(RocketEntity::new, MobCategory.MISC)
                     .sized(0.4F, 0.4F)
@@ -282,6 +303,9 @@ public final class ModEntities {
         event.put(VALENTINO.get(), ValentinoEntity.createAttributes().build());
         event.put(MAMMON.get(), MammonEntity.createAttributes().build());
         event.put(QUEEN_MAEVE.get(), QueenMaeveEntity.createAttributes().build());
+        event.put(VELVETTE.get(), VelvetteEntity.createAttributes().build());
+        event.put(FIZZ.get(), FizzEntity.createAttributes().build());
+        event.put(FIRECRACKER.get(), FirecrackerEntity.createAttributes().build());
         event.put(ADAM.get(), AdamEntity.createAttributes().build());
         event.put(SOLDIER_BOY.get(), SoldierBoyEntity.createAttributes().build());
     }

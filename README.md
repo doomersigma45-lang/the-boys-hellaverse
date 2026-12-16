@@ -247,6 +247,14 @@ Neutro e passivo: só revida quem o atacar. Skin própria.
 - **HP 55**, dano 10, **neutra**: só revida quem a atacar. Skin própria.
 - **Quebra vidro e portas** que estiverem no caminho até o alvo e tem o efeito `compound_v_tweaks:firecracker`.
 
+## Jack from Jupiter
+- **HP 90**, dano 34, **neutro**: só revida quem o atacar. Voa (efeito `compound_v:creative_flight`). Skin própria (braço fino, HD).
+- **Campo de força vermelho**: ao ser ferido cria uma bolha vermelha que **bloqueia todo o dano** por 5 s (recarga de 8 s; só /kill e o vazio passam).
+
+## Vaggie
+- **HP 23**, neutra: só revida quem a atacar. Skin própria (braço fino). Usa a **Lança**.
+- **Estocada de longe** (3 a 9,5 blocos, 12 de dano), **empurrão** (arremessa para trás) e **arremesso** do oponente para longe.
+
 ## Armas e munições
 
 Na aba criativa (e por receita de craft). Cada tiro gasta 1 munição do tipo da arma, que fica no inventário (ou na mão secundária). No criativo não gasta. Armas automáticas atiram enquanto o botão direito estiver pressionado.
@@ -258,6 +266,8 @@ Na aba criativa (e por receita de craft). Cada tiro gasta 1 munição do tipo da
 | AK-47 | Munição de Fuzil | 6 | 0,15 s (dispersão 1,5°) | 64 | automática |
 | Sniper | Munição de Sniper | 40 | 2 s | 160 | um tiro por clique |
 | RPG | Foguete de RPG | explosão (força 3,5) | 3 s | foguete | um tiro por clique |
+
+**Lança** (corpo a corpo, aba criativa): 12 de dano e alcance de ~10 blocos (alcance de entidade +7).
 
 As balas são de acerto instantâneo e contam como projéteis: Black Noir e Homelander são imunes a elas. O foguete do RPG explode, então Black Noir só leva 10% do dano. Os números ficam em `ModItems.java` (`GunItem.Stats`).
 

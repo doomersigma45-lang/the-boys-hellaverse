@@ -57,6 +57,9 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.VELVETTE_SPAWN_EGG.get());
                         output.accept(ModItems.FIZZ_SPAWN_EGG.get());
                         output.accept(ModItems.FIRECRACKER_SPAWN_EGG.get());
+                        output.accept(ModItems.JACK_FROM_JUPITER_SPAWN_EGG.get());
+                        output.accept(ModItems.VAGGIE_SPAWN_EGG.get());
+                        output.accept(ModItems.SPEAR.get());
                         output.accept(ModItems.ALASTOR_SPAWN_EGG.get());
                         output.accept(ModItems.ALASTOR_STAFF.get());
                         for (var weapon : new net.minecraft.world.item.Item[] {

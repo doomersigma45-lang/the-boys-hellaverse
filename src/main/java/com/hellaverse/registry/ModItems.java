@@ -4,6 +4,7 @@ import com.hellaverse.HellaverseMod;
 import com.hellaverse.Ring;
 import com.hellaverse.item.AlastorStaffItem;
 import com.hellaverse.item.CrowbarItem;
+import com.hellaverse.item.SpearItem;
 import com.hellaverse.item.GunItem;
 import com.hellaverse.item.RingKeyItem;
 import com.hellaverse.item.RpgItem;
@@ -86,6 +87,14 @@ public final class ModItems {
     /** Pe de cabra do Billy Butcher. */
     public static final RegistryObject<Item> CROWBAR = ITEMS.register("crowbar",
             () -> new CrowbarItem(new Item.Properties().stacksTo(1)));
+
+    /** Lanca da Vaggie: 12 de dano, alcance de ~10 blocos. */
+    public static final RegistryObject<Item> SPEAR = ITEMS.register("spear",
+            () -> new SpearItem(new Item.Properties().stacksTo(1)));
+    public static final RegistryObject<Item> JACK_FROM_JUPITER_SPAWN_EGG = ITEMS.register("jack_from_jupiter_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.JACK_FROM_JUPITER, 0xE8651A, 0xB5121B, new Item.Properties()));
+    public static final RegistryObject<Item> VAGGIE_SPAWN_EGG = ITEMS.register("vaggie_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.VAGGIE, 0xE8E8E8, 0xC0392B, new Item.Properties()));
 
     public static final RegistryObject<Item> SATAN_SPAWN_EGG = ITEMS.register("satan_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.SATAN, 0xB00000, 0xFFB000, new Item.Properties()));

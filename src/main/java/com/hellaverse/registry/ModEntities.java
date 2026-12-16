@@ -7,6 +7,8 @@ import com.hellaverse.entity.CarmillaEntity;
 import com.hellaverse.entity.FirecrackerEntity;
 import com.hellaverse.entity.FizzEntity;
 import com.hellaverse.entity.GoldBarEntity;
+import com.hellaverse.entity.JackFromJupiterEntity;
+import com.hellaverse.entity.VaggieEntity;
 import com.hellaverse.entity.VelvetteEntity;
 import com.hellaverse.entity.MammonEntity;
 import com.hellaverse.entity.QueenMaeveEntity;
@@ -265,6 +267,18 @@ public final class ModEntities {
                     .clientTrackingRange(16)
                     .build(HellaverseMod.MODID + ":firecracker"));
 
+    public static final RegistryObject<EntityType<JackFromJupiterEntity>> JACK_FROM_JUPITER = ENTITY_TYPES.register("jack_from_jupiter",
+            () -> EntityType.Builder.of(JackFromJupiterEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":jack_from_jupiter"));
+
+    public static final RegistryObject<EntityType<VaggieEntity>> VAGGIE = ENTITY_TYPES.register("vaggie",
+            () -> EntityType.Builder.of(VaggieEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":vaggie"));
+
     public static final RegistryObject<EntityType<RocketEntity>> ROCKET = ENTITY_TYPES.register("rocket",
             () -> EntityType.Builder.<RocketEntity>of(RocketEntity::new, MobCategory.MISC)
                     .sized(0.4F, 0.4F)
@@ -306,6 +320,8 @@ public final class ModEntities {
         event.put(VELVETTE.get(), VelvetteEntity.createAttributes().build());
         event.put(FIZZ.get(), FizzEntity.createAttributes().build());
         event.put(FIRECRACKER.get(), FirecrackerEntity.createAttributes().build());
+        event.put(JACK_FROM_JUPITER.get(), JackFromJupiterEntity.createAttributes().build());
+        event.put(VAGGIE.get(), VaggieEntity.createAttributes().build());
         event.put(ADAM.get(), AdamEntity.createAttributes().build());
         event.put(SOLDIER_BOY.get(), SoldierBoyEntity.createAttributes().build());
     }

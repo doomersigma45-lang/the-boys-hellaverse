@@ -1,6 +1,8 @@
 package com.hellaverse.client;
 
 import com.hellaverse.HellaverseMod;
+import com.hellaverse.entity.MammonEntity;
+import com.hellaverse.entity.ValentinoEntity;
 import com.hellaverse.registry.ModEntities;
 import net.minecraft.client.renderer.entity.NoopRenderer;
 import net.minecraft.client.renderer.entity.ThrownItemRenderer;
@@ -69,6 +71,13 @@ public final class ClientModEvents {
                 context -> new SimpleHumanoidRenderer<>(context, "the_deep"));
         event.registerEntityRenderer(ModEntities.CARMILLA.get(),
                 context -> new SimpleHumanoidRenderer<>(context, "carmilla", true));
+        event.registerEntityRenderer(ModEntities.VALENTINO.get(),
+                context -> new SimpleHumanoidRenderer<>(context, "valentino").withScale(ValentinoEntity.HEIGHT / 1.8F));
+        event.registerEntityRenderer(ModEntities.MAMMON.get(),
+                context -> new SimpleHumanoidRenderer<>(context, "mammon").withScale(MammonEntity.HEIGHT / 1.8F));
+        event.registerEntityRenderer(ModEntities.GOLD_BAR.get(), ThrownItemRenderer::new);
+        event.registerEntityRenderer(ModEntities.QUEEN_MAEVE.get(),
+                context -> new SimpleHumanoidRenderer<>(context, "queen_maeve", true));
         event.registerEntityRenderer(ModEntities.ROCKET.get(), ThrownItemRenderer::new);
         event.registerEntityRenderer(ModEntities.WEB_WEAVER.get(),
                 context -> new SimpleHumanoidRenderer<>(context, "web_weaver"));

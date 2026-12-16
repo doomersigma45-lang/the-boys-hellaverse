@@ -4,6 +4,10 @@ import com.hellaverse.HellaverseMod;
 import com.hellaverse.entity.ATrainEntity;
 import com.hellaverse.entity.AdamEntity;
 import com.hellaverse.entity.CarmillaEntity;
+import com.hellaverse.entity.GoldBarEntity;
+import com.hellaverse.entity.MammonEntity;
+import com.hellaverse.entity.QueenMaeveEntity;
+import com.hellaverse.entity.ValentinoEntity;
 import com.hellaverse.entity.TheDeepEntity;
 import com.hellaverse.entity.EmberlynnPinkleEntity;
 import com.hellaverse.entity.AlastorEntity;
@@ -215,6 +219,31 @@ public final class ModEntities {
                     .clientTrackingRange(16)
                     .build(HellaverseMod.MODID + ":carmilla"));
 
+    public static final RegistryObject<EntityType<ValentinoEntity>> VALENTINO = ENTITY_TYPES.register("valentino",
+            () -> EntityType.Builder.of(ValentinoEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, ValentinoEntity.HEIGHT)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":valentino"));
+
+    public static final RegistryObject<EntityType<MammonEntity>> MAMMON = ENTITY_TYPES.register("mammon",
+            () -> EntityType.Builder.of(MammonEntity::new, MobCategory.MONSTER)
+                    .sized(1.2F, MammonEntity.HEIGHT)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":mammon"));
+
+    public static final RegistryObject<EntityType<GoldBarEntity>> GOLD_BAR = ENTITY_TYPES.register("gold_bar",
+            () -> EntityType.Builder.<GoldBarEntity>of(GoldBarEntity::new, MobCategory.MISC)
+                    .sized(0.5F, 0.5F)
+                    .clientTrackingRange(4)
+                    .updateInterval(10)
+                    .build(HellaverseMod.MODID + ":gold_bar"));
+
+    public static final RegistryObject<EntityType<QueenMaeveEntity>> QUEEN_MAEVE = ENTITY_TYPES.register("queen_maeve",
+            () -> EntityType.Builder.of(QueenMaeveEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":queen_maeve"));
+
     public static final RegistryObject<EntityType<RocketEntity>> ROCKET = ENTITY_TYPES.register("rocket",
             () -> EntityType.Builder.<RocketEntity>of(RocketEntity::new, MobCategory.MISC)
                     .sized(0.4F, 0.4F)
@@ -250,6 +279,9 @@ public final class ModEntities {
         event.put(EMBERLYNN_PINKLE.get(), EmberlynnPinkleEntity.createAttributes().build());
         event.put(THE_DEEP.get(), TheDeepEntity.createAttributes().build());
         event.put(CARMILLA.get(), CarmillaEntity.createAttributes().build());
+        event.put(VALENTINO.get(), ValentinoEntity.createAttributes().build());
+        event.put(MAMMON.get(), MammonEntity.createAttributes().build());
+        event.put(QUEEN_MAEVE.get(), QueenMaeveEntity.createAttributes().build());
         event.put(ADAM.get(), AdamEntity.createAttributes().build());
         event.put(SOLDIER_BOY.get(), SoldierBoyEntity.createAttributes().build());
     }

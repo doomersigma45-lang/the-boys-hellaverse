@@ -222,6 +222,18 @@ Neutro e passivo: só revida quem o atacar. Skin própria.
 - **Chute**: 24 de dano + empurrão e **desarma** (derruba o item da mão principal, que pode ser pego de volta após 2 s); a cada 4 s.
 - **Grandes saltos** em direção ao alvo e **arremesso**: lança o oponente para longe (6 de dano), a cada 9 s.
 
+## Valentino
+- **HP 123**, dano 7, 2,3 blocos de altura, **neutro**: só revida quem o atacar. Skin própria.
+- Atira com o **revólver** e solta uma **nuvem de gás vermelho** (raio de 5 blocos, 4 s, recarga de 10 s) que dá **náusea** a quem estiver nela.
+
+## Mammon
+- **Boss**, **HP 4500**, dano 26, 4 blocos de altura, hostil a jogadores. Skin própria.
+- **Laser verde** (20 de dano por pulso, até 40 blocos) e **rajadas de barras/blocos de ouro** (7 projéteis, 6 de dano cada). Abre portas.
+
+## Queen Maeve
+- **HP 345**, dano 35 (com a espada de ferro), **neutra**: só revida quem a atacar. Skin própria (braço fino).
+- **Soco** de 35 de dano que **arremessa** o oponente para trás (a cada 3 s) e **arremesso** do oponente para longe (10 de dano, a cada 9 s).
+
 ## Armas e munições
 
 Na aba criativa (e por receita de craft). Cada tiro gasta 1 munição do tipo da arma, que fica no inventário (ou na mão secundária). No criativo não gasta. Armas automáticas atiram enquanto o botão direito estiver pressionado.

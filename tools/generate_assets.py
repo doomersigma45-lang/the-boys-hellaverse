@@ -256,7 +256,7 @@ def gen_lang():
                         ("lamplighter", "Lamplighter"), ("cherri_bomb", "Cherri Bomb"),
                         ("alastor", "Alastor"), ("frenchie", "Frenchie"), ("moxxie", "Moxxie"), ("asmodeus", "Asmodeus"), ("vox", "Vox"), ("stormfront", "Stormfront"), ("beelzebub", "Beelzebub"), ("billy_butcher", "Billy Butcher"), ("blitzo", "Blitzo"), ("satan", "Satan"), ("bombsight", "Bombsight"),
                         ("ryan", "Ryan"), ("octavia", "Octavia"),
-                        ("a_train", "A-Train"), ("emberlynn_pinkle", "Emberlynn Pinkle"), ("the_deep", "The Deep"), ("carmilla", "Carmilla"), ("valentino", "Valentino"), ("mammon", "Mammon"), ("queen_maeve", "Queen Maeve"), ("velvette", "Velvette"), ("fizz", "Fizz"), ("firecracker", "Firecracker"), ("jack_from_jupiter", "Jack from Jupiter"), ("vaggie", "Vaggie"), ("translucent", "Translucent"), ("starlight", "Starlight"), ("millie", "Millie"), ("loona", "Loona"), ("stolas", "Stolas"), ("husk", "Husk"), ("black_noir_2", "Black Noir 2"), ("mothers_milk", "Mother's Milk")):
+                        ("a_train", "A-Train"), ("emberlynn_pinkle", "Emberlynn Pinkle"), ("the_deep", "The Deep"), ("carmilla", "Carmilla"), ("valentino", "Valentino"), ("mammon", "Mammon"), ("queen_maeve", "Queen Maeve"), ("velvette", "Velvette"), ("fizz", "Fizz"), ("firecracker", "Firecracker"), ("jack_from_jupiter", "Jack from Jupiter"), ("vaggie", "Vaggie"), ("translucent", "Translucent"), ("starlight", "Starlight"), ("millie", "Millie"), ("loona", "Loona"), ("stolas", "Stolas"), ("husk", "Husk"), ("black_noir_2", "Black Noir 2"), ("mothers_milk", "Mother's Milk"), ("billy_butcher_temp_v", "Billy Butcher Temp-V"), ("black_noir_comics", "Black Noir Comics")):
         en[f"entity.{MOD}.{ent}"] = label
         pt[f"entity.{MOD}.{ent}"] = label
         en[f"item.{MOD}.{ent}_spawn_egg"] = f"{label} Spawn Egg"
@@ -361,7 +361,7 @@ def gen_tags():
 
 
 # Personagens com skin propria (textures/entity/<nome>.png e mantida a mao, nao e gerada aqui).
-CHARACTERS = ("black_noir", "homelander", "homelander_new", "kimiko", "web_weaver", "adam", "soldier_boy", "lamplighter", "cherri_bomb", "alastor", "frenchie", "moxxie", "asmodeus", "vox", "stormfront", "beelzebub", "billy_butcher", "blitzo", "satan", "bombsight", "ryan", "octavia", "a_train", "emberlynn_pinkle", "the_deep", "carmilla", "valentino", "mammon", "queen_maeve", "velvette", "fizz", "firecracker", "jack_from_jupiter", "vaggie", "translucent", "starlight", "millie", "loona", "stolas", "husk", "black_noir_2", "mothers_milk")
+CHARACTERS = ("black_noir", "homelander", "homelander_new", "kimiko", "web_weaver", "adam", "soldier_boy", "lamplighter", "cherri_bomb", "alastor", "frenchie", "moxxie", "asmodeus", "vox", "stormfront", "beelzebub", "billy_butcher", "blitzo", "satan", "bombsight", "ryan", "octavia", "a_train", "emberlynn_pinkle", "the_deep", "carmilla", "valentino", "mammon", "queen_maeve", "velvette", "fizz", "firecracker", "jack_from_jupiter", "vaggie", "translucent", "starlight", "millie", "loona", "stolas", "husk", "black_noir_2", "mothers_milk", "billy_butcher_temp_v", "black_noir_comics")
 
 
 def gen_characters():

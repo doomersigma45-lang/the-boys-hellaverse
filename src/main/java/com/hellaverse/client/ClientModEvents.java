@@ -108,6 +108,10 @@ public final class ClientModEvents {
                 context -> new SimpleHumanoidRenderer<>(context, "mothers_milk"));
         event.registerEntityRenderer(ModEntities.METEOR.get(), NoopRenderer::new);
         event.registerEntityRenderer(ModEntities.CARD.get(), ThrownItemRenderer::new);
+        event.registerEntityRenderer(ModEntities.BILLY_BUTCHER_TEMP_V.get(),
+                context -> new SimpleHumanoidRenderer<>(context, "billy_butcher")); // mesma skin do Billy Butcher
+        event.registerEntityRenderer(ModEntities.BLACK_NOIR_COMICS.get(),
+                context -> new SimpleHumanoidRenderer<>(context, "black_noir_comics"));
         event.registerEntityRenderer(ModEntities.ROCKET.get(), ThrownItemRenderer::new);
         event.registerEntityRenderer(ModEntities.WEB_WEAVER.get(),
                 context -> new SimpleHumanoidRenderer<>(context, "web_weaver"));

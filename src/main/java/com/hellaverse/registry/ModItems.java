@@ -120,6 +120,11 @@ public final class ModItems {
     public static final RegistryObject<Item> PLAYING_CARD = ITEMS.register("playing_card",
             () -> new PlayingCardItem(new Item.Properties()));
 
+    public static final RegistryObject<Item> BILLY_BUTCHER_TEMP_V_SPAWN_EGG = ITEMS.register("billy_butcher_temp_v_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.BILLY_BUTCHER_TEMP_V, 0x2E3B55, 0xE04A3A, new Item.Properties()));
+    public static final RegistryObject<Item> BLACK_NOIR_COMICS_SPAWN_EGG = ITEMS.register("black_noir_comics_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.BLACK_NOIR_COMICS, 0x0B0B0F, 0xD9C7A5, new Item.Properties()));
+
     public static final RegistryObject<Item> SATAN_SPAWN_EGG = ITEMS.register("satan_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.SATAN, 0xB00000, 0xFFB000, new Item.Properties()));
     public static final RegistryObject<Item> BOMBSIGHT_SPAWN_EGG = ITEMS.register("bombsight_spawn_egg",

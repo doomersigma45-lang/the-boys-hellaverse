@@ -29,6 +29,8 @@ import com.hellaverse.entity.AlastorEntity;
 import com.hellaverse.entity.AsmodeusEntity;
 import com.hellaverse.entity.BeelzebubEntity;
 import com.hellaverse.entity.BillyButcherEntity;
+import com.hellaverse.entity.BillyButcherTempVEntity;
+import com.hellaverse.entity.BlackNoirComicsEntity;
 import com.hellaverse.entity.BlackNoirEntity;
 import com.hellaverse.entity.OctaviaEntity;
 import com.hellaverse.entity.PinkMagicEntity;
@@ -359,6 +361,18 @@ public final class ModEntities {
                     .updateInterval(10)
                     .build(HellaverseMod.MODID + ":card"));
 
+    public static final RegistryObject<EntityType<BillyButcherTempVEntity>> BILLY_BUTCHER_TEMP_V = ENTITY_TYPES.register("billy_butcher_temp_v",
+            () -> EntityType.Builder.of(BillyButcherTempVEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":billy_butcher_temp_v"));
+
+    public static final RegistryObject<EntityType<BlackNoirComicsEntity>> BLACK_NOIR_COMICS = ENTITY_TYPES.register("black_noir_comics",
+            () -> EntityType.Builder.of(BlackNoirComicsEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":black_noir_comics"));
+
     public static final RegistryObject<EntityType<RocketEntity>> ROCKET = ENTITY_TYPES.register("rocket",
             () -> EntityType.Builder.<RocketEntity>of(RocketEntity::new, MobCategory.MISC)
                     .sized(0.4F, 0.4F)
@@ -385,6 +399,8 @@ public final class ModEntities {
         event.put(VOX.get(), VoxEntity.createAttributes().build());
         event.put(STORMFRONT.get(), StormfrontEntity.createAttributes().build());
         event.put(BEELZEBUB.get(), BeelzebubEntity.createAttributes().build());
+        event.put(BILLY_BUTCHER_TEMP_V.get(), BillyButcherTempVEntity.createAttributes().build());
+        event.put(BLACK_NOIR_COMICS.get(), BlackNoirComicsEntity.createAttributes().build());
         event.put(BILLY_BUTCHER.get(), BillyButcherEntity.createAttributes().build());
         event.put(BLITZO.get(), BlitzoEntity.createAttributes().build());
         event.put(SATAN.get(), SatanEntity.createAttributes().build());

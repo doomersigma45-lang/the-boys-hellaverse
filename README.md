@@ -287,6 +287,14 @@ Neutro e passivo: só revida quem o atacar. Skin própria.
 ## Mother's Milk
 - **HP 35**, dano 5, **neutro**: só revida quem o atacar. Abre portas e atira de **AK-47** (alvo a mais de 12 blocos) ou **revólver** (de perto). Skin própria.
 
+## Billy Butcher Temp-V
+- **HP 140**, dano 23 (pé de cabra), **neutro**: só revida quem o atacar. Mesma skin do Billy Butcher.
+- Tem o efeito `compound_v:laser_eyes_basic` (laser de 6 de dano por pulso) e é **imune a projéteis**.
+
+## Black Noir Comics
+- **HP 750**, dano 190, **neutro**: só revida quem o atacar. Skin própria.
+- **Imune a projéteis e explosões**, tem `compound_v:laser_eyes_advanced` (laser de 20 de dano por pulso) e **agarra** o oponente que se afasta (4 a 20 blocos): puxa para perto e o prende por 1 s, a cada 4 s.
+
 ## Armas e munições
 
 Na aba criativa (e por receita de craft). Cada tiro gasta 1 munição do tipo da arma, que fica no inventário (ou na mão secundária). No criativo não gasta. Armas automáticas atiram enquanto o botão direito estiver pressionado.

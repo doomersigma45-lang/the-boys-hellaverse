@@ -33,7 +33,7 @@ import net.minecraft.world.phys.Vec3;
  * vermelho que bloqueia todo o dano por 5 s (recarga de 8 s).
  */
 public class LuciferEntity extends PathfinderMob {
-    public static final double MAX_HEALTH = 650.0D;
+    public static final double MAX_HEALTH = 1200.0D;
     public static final double ATTACK_DAMAGE = 165.0D;
     private static final DustParticleOptions RED_BEAM = new DustParticleOptions(new Vector3f(0.95F, 0.05F, 0.1F), 1.6F);
     public LuciferEntity(EntityType<? extends LuciferEntity> type, Level level) {

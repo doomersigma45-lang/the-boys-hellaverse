@@ -296,7 +296,7 @@ Neutro e passivo: só revida quem o atacar. Skin própria.
 - **Imune a projéteis e explosões**, tem `compound_v:laser_eyes_advanced` (laser de 20 de dano por pulso) e **agarra** o oponente que se afasta (4 a 20 blocos): puxa para perto e o prende por 1 s, a cada 4 s.
 
 ## Lúcifer
-- **HP 650**, dano 165, **neutro**: só revida quem o atacar. **Voa**. Skin própria (braço fino).
+- **HP 1200**, dano 165, **neutro**: só revida quem o atacar. **Voa**. Skin própria (braço fino).
 - **Feixes de fogo** (12 por pulso), **feixes vermelhos** (15 por pulso) e **agarra o oponente** de perto: segura à frente e desfere 8 golpes de 25 de dano em 2 s, terminando com um arremesso (a cada 10 s).
 
 ## Hughie

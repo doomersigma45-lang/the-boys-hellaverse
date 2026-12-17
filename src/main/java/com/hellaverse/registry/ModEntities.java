@@ -40,6 +40,7 @@ import com.hellaverse.entity.BlueFireballEntity;
 import com.hellaverse.entity.CherriBombEntity;
 import com.hellaverse.entity.FrenchieEntity;
 import com.hellaverse.entity.HomelanderEntity;
+import com.hellaverse.entity.HomelanderNewEntity;
 import com.hellaverse.entity.KimikoEntity;
 import com.hellaverse.entity.LamplighterEntity;
 import com.hellaverse.entity.MoxxieEntity;
@@ -74,6 +75,13 @@ public final class ModEntities {
                     .sized(0.6F, 1.8F)
                     .clientTrackingRange(16)
                     .build(HellaverseMod.MODID + ":homelander"));
+
+    /** "Homelander" (versao nova): 600 de vida e 70 de dano; o antigo passou a ser o "Homelander V1". */
+    public static final RegistryObject<EntityType<HomelanderNewEntity>> HOMELANDER_NEW = ENTITY_TYPES.register("homelander_new",
+            () -> EntityType.Builder.of(HomelanderNewEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":homelander_new"));
 
     public static final RegistryObject<EntityType<KimikoEntity>> KIMIKO = ENTITY_TYPES.register("kimiko",
             () -> EntityType.Builder.of(KimikoEntity::new, MobCategory.CREATURE)
@@ -364,6 +372,7 @@ public final class ModEntities {
     public static void registerAttributes(EntityAttributeCreationEvent event) {
         event.put(BLACK_NOIR.get(), BlackNoirEntity.createAttributes().build());
         event.put(HOMELANDER.get(), HomelanderEntity.createAttributes().build());
+        event.put(HOMELANDER_NEW.get(), HomelanderNewEntity.createAttributes().build());
         event.put(KIMIKO.get(), KimikoEntity.createAttributes().build());
         event.put(WEB_WEAVER.get(), WebWeaverEntity.createAttributes().build());
         event.put(LAMPLIGHTER.get(), LamplighterEntity.createAttributes().build());

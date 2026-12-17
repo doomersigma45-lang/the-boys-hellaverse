@@ -41,7 +41,9 @@ Mob neutro com a skin enviada, disponível no ovo de spawn da aba criativa.
 | Portas/janelas | quebra portas, vidros e painéis no caminho do alvo (respeita `mobGriefing`) |
 | Comportamento | só ataca quem o atacou primeiro e mobs hostis |
 
-## Homelander
+## Homelander V1
+
+> No jogo o Homelander original agora se chama **Homelander V1** (1000 de vida / 150 de dano). Existe também o **Homelander** (versão nova), com as mesmas habilidades, efeitos e skin, mas **600 de vida e 70 de dano** (ovo `homelander_new`).
 
 Neutro e hostil: ataca **mobs hostis** e revida quem o atacar, inclusive jogadores. Ovo de spawn na aba criativa. Skin própria (128x128).
 

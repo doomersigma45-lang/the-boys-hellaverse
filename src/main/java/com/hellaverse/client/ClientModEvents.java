@@ -24,6 +24,8 @@ public final class ClientModEvents {
         event.registerEntityRenderer(ModEntities.BLACK_NOIR.get(), BlackNoirRenderer::new);
         event.registerEntityRenderer(ModEntities.HOMELANDER.get(),
                 context -> new SimpleHumanoidRenderer<>(context, "homelander"));
+        event.registerEntityRenderer(ModEntities.HOMELANDER_NEW.get(),
+                context -> new SimpleHumanoidRenderer<>(context, "homelander")); // mesma skin do V1
         event.registerEntityRenderer(ModEntities.KIMIKO.get(),
                 context -> new SimpleHumanoidRenderer<>(context, "kimiko"));
         event.registerEntityRenderer(ModEntities.ADAM.get(),

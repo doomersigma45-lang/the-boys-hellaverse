@@ -251,7 +251,7 @@ def gen_lang():
           "message.hellaverse.pact_item_taken": "O Alastor levou %s x %s de você...",
           "message.hellaverse.pact_teleport": "O Alastor mandou você para outro lugar...",
           "message.hellaverse.pact_near_death": "O preço do Alastor: você sente a vida se esvaindo..."}
-    for ent, label in (("homelander", "Homelander"), ("kimiko", "Kimiko"), ("web_weaver", "Web Weaver"),
+    for ent, label in (("homelander", "Homelander V1"), ("homelander_new", "Homelander"), ("kimiko", "Kimiko"), ("web_weaver", "Web Weaver"),
                         ("adam", "Adam"), ("soldier_boy", "Soldier Boy"),
                         ("lamplighter", "Lamplighter"), ("cherri_bomb", "Cherri Bomb"),
                         ("alastor", "Alastor"), ("frenchie", "Frenchie"), ("moxxie", "Moxxie"), ("asmodeus", "Asmodeus"), ("vox", "Vox"), ("stormfront", "Stormfront"), ("beelzebub", "Beelzebub"), ("billy_butcher", "Billy Butcher"), ("blitzo", "Blitzo"), ("satan", "Satan"), ("bombsight", "Bombsight"),
@@ -361,7 +361,7 @@ def gen_tags():
 
 
 # Personagens com skin propria (textures/entity/<nome>.png e mantida a mao, nao e gerada aqui).
-CHARACTERS = ("black_noir", "homelander", "kimiko", "web_weaver", "adam", "soldier_boy", "lamplighter", "cherri_bomb", "alastor", "frenchie", "moxxie", "asmodeus", "vox", "stormfront", "beelzebub", "billy_butcher", "blitzo", "satan", "bombsight", "ryan", "octavia", "a_train", "emberlynn_pinkle", "the_deep", "carmilla", "valentino", "mammon", "queen_maeve", "velvette", "fizz", "firecracker", "jack_from_jupiter", "vaggie", "translucent", "starlight", "millie", "loona", "stolas", "husk", "black_noir_2", "mothers_milk")
+CHARACTERS = ("black_noir", "homelander", "homelander_new", "kimiko", "web_weaver", "adam", "soldier_boy", "lamplighter", "cherri_bomb", "alastor", "frenchie", "moxxie", "asmodeus", "vox", "stormfront", "beelzebub", "billy_butcher", "blitzo", "satan", "bombsight", "ryan", "octavia", "a_train", "emberlynn_pinkle", "the_deep", "carmilla", "valentino", "mammon", "queen_maeve", "velvette", "fizz", "firecracker", "jack_from_jupiter", "vaggie", "translucent", "starlight", "millie", "loona", "stolas", "husk", "black_noir_2", "mothers_milk")
 
 
 def gen_characters():

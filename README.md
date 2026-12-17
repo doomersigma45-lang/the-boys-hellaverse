@@ -43,13 +43,13 @@ Mob neutro com a skin enviada, disponível no ovo de spawn da aba criativa.
 
 ## Homelander V1
 
-> No jogo o Homelander original agora se chama **Homelander V1** (5000 de vida / 350 de dano). Existe também o **Homelander** (versão nova), com as mesmas habilidades, efeitos e skin, mas **600 de vida e 70 de dano** (ovo `homelander_new`).
+> No jogo o Homelander original agora se chama **Homelander V1** (5000 de vida / 1100 de dano). Existe também o **Homelander** (versão nova), com as mesmas habilidades, efeitos e skin, mas **600 de vida e 70 de dano** (ovo `homelander_new`).
 
 Neutro e hostil: ataca **mobs hostis** e revida quem o atacar, inclusive jogadores. Ovo de spawn na aba criativa. Skin própria (128x128).
 
 | Atributo | Valor |
 |---|---|
-| Vida / dano | 5000 / 350 |
+| Vida / dano | 5000 / 1100 |
 | Efeitos | Resistência II, `compound_v:laser_eyes_advanced`, `compound_v:creative_flight` (permanentes) |
 | Projéteis | imune (balas das armas contam como projéteis) |
 | Dano recebido | −40% em tudo (além da Resistência II), exceto `/kill` e vazio |
@@ -296,7 +296,7 @@ Neutro e passivo: só revida quem o atacar. Skin própria.
 - **Imune a projéteis e explosões**, tem `compound_v:laser_eyes_advanced` (laser de 20 de dano por pulso) e **agarra** o oponente que se afasta (4 a 20 blocos): puxa para perto e o prende por 1 s, a cada 4 s.
 
 ## Lúcifer
-- **HP 1200**, dano 165, **neutro**: só revida quem o atacar. **Voa**. Skin própria (braço fino).
+- **HP 6666**, dano 777, **neutro**: só revida quem o atacar. **Imune a projéteis e explosões**. **Voa**. Skin própria (braço fino).
 - **Feixes de fogo** (12 por pulso), **feixes vermelhos** (15 por pulso) e **agarra o oponente** de perto: segura à frente e desfere 8 golpes de 25 de dano em 2 s, terminando com um arremesso (a cada 10 s).
 
 ## Hughie

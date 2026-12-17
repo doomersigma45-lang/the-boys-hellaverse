@@ -8,6 +8,9 @@ import net.minecraft.core.particles.ParticleTypes;
 import org.joml.Vector3f;
 
 import net.minecraft.sounds.SoundEvent;
+import net.minecraft.tags.DamageTypeTags;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.projectile.Projectile;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.EntityType;
@@ -33,8 +36,8 @@ import net.minecraft.world.phys.Vec3;
  * vermelho que bloqueia todo o dano por 5 s (recarga de 8 s).
  */
 public class LuciferEntity extends PathfinderMob {
-    public static final double MAX_HEALTH = 1200.0D;
-    public static final double ATTACK_DAMAGE = 165.0D;
+    public static final double MAX_HEALTH = 6666.0D;
+    public static final double ATTACK_DAMAGE = 777.0D;
     private static final DustParticleOptions RED_BEAM = new DustParticleOptions(new Vector3f(0.95F, 0.05F, 0.1F), 1.6F);
     public LuciferEntity(EntityType<? extends LuciferEntity> type, Level level) {
         super(type, level);
@@ -97,6 +100,20 @@ public class LuciferEntity extends PathfinderMob {
     @Override
     public boolean causeFallDamage(float distance, float multiplier, DamageSource source) {
         return false;
+    }
+
+    /** Imune a projeteis e explosoes; quem atirou vira alvo. */
+    @Override
+    public boolean hurt(DamageSource source, float amount) {
+        if (source.is(DamageTypeTags.IS_PROJECTILE) || source.is(DamageTypeTags.IS_EXPLOSION)
+                || source.getDirectEntity() instanceof Projectile) {
+            if (source.getEntity() instanceof LivingEntity attacker && attacker != this
+                    && !(attacker instanceof Player p && (p.isCreative() || p.isSpectator()))) {
+                setTarget(attacker);
+            }
+            return false;
+        }
+        return super.hurt(source, amount);
     }
 
     @Override

@@ -255,6 +255,20 @@ Neutro e passivo: só revida quem o atacar. Skin própria.
 - **HP 23**, neutra: só revida quem a atacar. Skin própria (braço fino). Usa a **Lança**.
 - **Estocada de longe** (3 a 9,5 blocos, 12 de dano), **empurrão** (arremessa para trás) e **arremesso** do oponente para longe.
 
+## Translucent
+- **HP 50**, dano 9, **neutro**: só revida quem o atacar. Skin própria (braço fino).
+- Em combate fica **invisível** (efeito `compound_v:invisibility` + invisibilidade) e, enquanto invisível, é **imune a explosões e projéteis**.
+
+## Starlight
+- **HP 65**, dano 5, **neutra**: só revida quem a atacar. Voa (`compound_v:creative_flight`) e tem o efeito `compound_v_tweaks:starlight`. Skin própria.
+- **Feixes de luz** (6 de dano por pulso, até 32 blocos): só funcionam quando há luz no local dela (luminosidade 8 ou mais).
+
+## Millie
+- **HP 14**, **neutra**: só revida quem a atacar. **Machado de netherite** (10 de dano) e velocidade maior que a de um jogador (0,4). Skin própria.
+
+## Loona
+- **HP 21**, dano 5, **neutra**: só revida quem a atacar. Mais rápida que um jogador (velocidade 0,42). Skin própria (braço fino).
+
 ## Armas e munições
 
 Na aba criativa (e por receita de craft). Cada tiro gasta 1 munição do tipo da arma, que fica no inventário (ou na mão secundária). No criativo não gasta. Armas automáticas atiram enquanto o botão direito estiver pressionado.

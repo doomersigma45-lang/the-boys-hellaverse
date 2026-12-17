@@ -8,6 +8,10 @@ import com.hellaverse.entity.FirecrackerEntity;
 import com.hellaverse.entity.FizzEntity;
 import com.hellaverse.entity.GoldBarEntity;
 import com.hellaverse.entity.JackFromJupiterEntity;
+import com.hellaverse.entity.LoonaEntity;
+import com.hellaverse.entity.MillieEntity;
+import com.hellaverse.entity.StarlightEntity;
+import com.hellaverse.entity.TranslucentEntity;
 import com.hellaverse.entity.VaggieEntity;
 import com.hellaverse.entity.VelvetteEntity;
 import com.hellaverse.entity.MammonEntity;
@@ -279,6 +283,30 @@ public final class ModEntities {
                     .clientTrackingRange(16)
                     .build(HellaverseMod.MODID + ":vaggie"));
 
+    public static final RegistryObject<EntityType<TranslucentEntity>> TRANSLUCENT = ENTITY_TYPES.register("translucent",
+            () -> EntityType.Builder.of(TranslucentEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":translucent"));
+
+    public static final RegistryObject<EntityType<StarlightEntity>> STARLIGHT = ENTITY_TYPES.register("starlight",
+            () -> EntityType.Builder.of(StarlightEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":starlight"));
+
+    public static final RegistryObject<EntityType<MillieEntity>> MILLIE = ENTITY_TYPES.register("millie",
+            () -> EntityType.Builder.of(MillieEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":millie"));
+
+    public static final RegistryObject<EntityType<LoonaEntity>> LOONA = ENTITY_TYPES.register("loona",
+            () -> EntityType.Builder.of(LoonaEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":loona"));
+
     public static final RegistryObject<EntityType<RocketEntity>> ROCKET = ENTITY_TYPES.register("rocket",
             () -> EntityType.Builder.<RocketEntity>of(RocketEntity::new, MobCategory.MISC)
                     .sized(0.4F, 0.4F)
@@ -322,6 +350,10 @@ public final class ModEntities {
         event.put(FIRECRACKER.get(), FirecrackerEntity.createAttributes().build());
         event.put(JACK_FROM_JUPITER.get(), JackFromJupiterEntity.createAttributes().build());
         event.put(VAGGIE.get(), VaggieEntity.createAttributes().build());
+        event.put(TRANSLUCENT.get(), TranslucentEntity.createAttributes().build());
+        event.put(STARLIGHT.get(), StarlightEntity.createAttributes().build());
+        event.put(MILLIE.get(), MillieEntity.createAttributes().build());
+        event.put(LOONA.get(), LoonaEntity.createAttributes().build());
         event.put(ADAM.get(), AdamEntity.createAttributes().build());
         event.put(SOLDIER_BOY.get(), SoldierBoyEntity.createAttributes().build());
     }

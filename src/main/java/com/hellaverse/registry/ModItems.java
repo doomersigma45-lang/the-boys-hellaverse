@@ -96,6 +96,15 @@ public final class ModItems {
     public static final RegistryObject<Item> VAGGIE_SPAWN_EGG = ITEMS.register("vaggie_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.VAGGIE, 0xE8E8E8, 0xC0392B, new Item.Properties()));
 
+    public static final RegistryObject<Item> TRANSLUCENT_SPAWN_EGG = ITEMS.register("translucent_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.TRANSLUCENT, 0xDDE6F2, 0x6A5ACD, new Item.Properties()));
+    public static final RegistryObject<Item> STARLIGHT_SPAWN_EGG = ITEMS.register("starlight_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.STARLIGHT, 0xFFD84A, 0xFFF6C8, new Item.Properties()));
+    public static final RegistryObject<Item> MILLIE_SPAWN_EGG = ITEMS.register("millie_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.MILLIE, 0xD8D8D8, 0xC0392B, new Item.Properties()));
+    public static final RegistryObject<Item> LOONA_SPAWN_EGG = ITEMS.register("loona_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.LOONA, 0xE6E6EE, 0x3A3F5C, new Item.Properties()));
+
     public static final RegistryObject<Item> SATAN_SPAWN_EGG = ITEMS.register("satan_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.SATAN, 0xB00000, 0xFFB000, new Item.Properties()));
     public static final RegistryObject<Item> BOMBSIGHT_SPAWN_EGG = ITEMS.register("bombsight_spawn_egg",

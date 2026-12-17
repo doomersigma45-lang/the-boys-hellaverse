@@ -12,6 +12,7 @@ import net.minecraft.sounds.SoundEvents;
 import net.minecraft.tags.DamageTypeTags;
 import net.minecraft.world.BossEvent;
 import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.ai.attributes.AttributeInstance;
@@ -130,6 +131,9 @@ public class StolasEntity extends AbstractBossEntity {
     @Override
     protected void customServerAiStep() {
         super.customServerAiStep();
+        if (tickCount % 40 == 0) {
+            PermanentEffects.grant(this, MobEffects.DAMAGE_RESISTANCE, 2); // Resistencia III
+        }
         if (!isPhaseTwo() && getHealth() <= getMaxHealth() / 2.0F) {
             enterPhaseTwo();
         }

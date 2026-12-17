@@ -270,7 +270,7 @@ Neutro e passivo: só revida quem o atacar. Skin própria.
 - **HP 21**, dano 5, **neutra**: só revida quem a atacar. Mais rápida que um jogador (velocidade 0,42). Skin própria (braço fino).
 
 ## Stolas
-- **Boss**, **HP 666**, dano 45, hostil a jogadores. Skin própria.
+- **Boss**, **HP 666**, dano 45, hostil a jogadores, com **Resistência III**. Skin própria.
 - **Meteoros vermelhos** (20 de dano em área, sem destruir blocos), **feixes de magia roxo escuro** (12 por pulso) e **feixes de fogo** (8 por pulso).
 - **Campo de força**: ao ser ferido fica **invulnerável por 5 s** (recarga de 15 s).
 - **Segunda forma** com metade da vida: +50% de dano, +30% de velocidade, 6 meteoros por rodada (em vez de 3), campo de força imediato e partículas de fogo azul.

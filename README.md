@@ -289,11 +289,24 @@ Neutro e passivo: só revida quem o atacar. Skin própria.
 
 ## Billy Butcher Temp-V
 - **HP 140**, dano 23 (pé de cabra), **neutro**: só revida quem o atacar. Mesma skin do Billy Butcher.
-- Tem o efeito `compound_v:laser_eyes_basic` (laser de 6 de dano por pulso) e é **imune a projéteis**.
+- Tem o efeito `compound_v:laser_eyes_basic` (laser **amarelo** de 6 de dano por pulso) e é **imune a projéteis**.
 
 ## Black Noir Comics
 - **HP 750**, dano 190, **neutro**: só revida quem o atacar. Skin própria.
 - **Imune a projéteis e explosões**, tem `compound_v:laser_eyes_advanced` (laser de 20 de dano por pulso) e **agarra** o oponente que se afasta (4 a 20 blocos): puxa para perto e o prende por 1 s, a cada 4 s.
+
+## Lúcifer
+- **HP 650**, dano 165, **neutro**: só revida quem o atacar. **Voa**. Skin própria (braço fino).
+- **Feixes de fogo** (12 por pulso), **feixes vermelhos** (15 por pulso) e **agarra o oponente** de perto: segura à frente e desfere 8 golpes de 25 de dano em 2 s, terminando com um arremesso (a cada 10 s).
+
+## Hughie
+- **HP 20**, **neutro**: só revida quem o atacar. Abre portas e atira de **AK-47**. Skin própria.
+
+## Lute
+- **HP 40**, **neutra**: só revida quem a atacar. **Voa** e luta com a **Espada Angelical** (16 de dano). Skin própria (braço fino).
+
+## Swatto
+- **HP 45**, dano 15, **neutro**: só revida quem o atacar. Voa (`compound_v:creative_flight`) e usa uma **elytra** (aparece nas costas). Skin própria.
 
 ## Armas e munições
 
@@ -306,6 +319,8 @@ Na aba criativa (e por receita de craft). Cada tiro gasta 1 munição do tipo da
 | AK-47 | Munição de Fuzil | 6 | 0,15 s (dispersão 1,5°) | 64 | automática |
 | Sniper | Munição de Sniper | 40 | 2 s | 160 | um tiro por clique |
 | RPG | Foguete de RPG | explosão (força 3,5) | 3 s | foguete | um tiro por clique |
+
+**Espada Angelical** (corpo a corpo, aba criativa): 16 de dano, usa a textura `katana2.png`.
 
 **Lança** (corpo a corpo, aba criativa): 12 de dano e alcance de ~10 blocos (alcance de entidade +7).
 

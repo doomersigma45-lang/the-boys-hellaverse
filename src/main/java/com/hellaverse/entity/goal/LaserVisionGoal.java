@@ -15,8 +15,11 @@ import org.joml.Vector3f;
  * O feixe e implementado aqui (particulas + dano), pois o laser do Compound V so funciona para jogadores.
  */
 public class LaserVisionGoal extends Goal {
-    private static final DustParticleOptions CORE = new DustParticleOptions(new Vector3f(1.0F, 0.1F, 0.1F), 1.4F);
-    private static final DustParticleOptions GLOW = new DustParticleOptions(new Vector3f(1.0F, 0.55F, 0.2F), 0.9F);
+    private static final DustParticleOptions RED_CORE = new DustParticleOptions(new Vector3f(1.0F, 0.1F, 0.1F), 1.4F);
+    private static final DustParticleOptions RED_GLOW = new DustParticleOptions(new Vector3f(1.0F, 0.55F, 0.2F), 0.9F);
+    /** Variante amarela (ex.: Billy Butcher Temp-V). */
+    public static final DustParticleOptions YELLOW_CORE = new DustParticleOptions(new Vector3f(1.0F, 0.9F, 0.1F), 1.4F);
+    public static final DustParticleOptions YELLOW_GLOW = new DustParticleOptions(new Vector3f(1.0F, 1.0F, 0.6F), 0.9F);
 
     private static final double MIN_RANGE = 4.0D;
     private static final double MAX_RANGE = 48.0D;
@@ -26,10 +29,18 @@ public class LaserVisionGoal extends Goal {
 
     private final Mob mob;
     private final float damage;
+    private final DustParticleOptions core;
+    private final DustParticleOptions glow;
     private long nextAllowedTime;
     private int firing;
 
     public LaserVisionGoal(Mob mob, float damagePerHit) {
+        this(mob, damagePerHit, RED_CORE, RED_GLOW);
+    }
+
+    public LaserVisionGoal(Mob mob, float damagePerHit, DustParticleOptions core, DustParticleOptions glow) {
+        this.core = core;
+        this.glow = glow;
         this.mob = mob;
         this.damage = damagePerHit;
         setFlags(EnumSet.of(Flag.LOOK));
@@ -100,8 +111,8 @@ public class LaserVisionGoal extends Goal {
         Vec3 step = delta.normalize().scale(0.75D);
         Vec3 point = from.add(step); // comeca um pouco a frente dos olhos
         for (double travelled = 0.75D; travelled < length; travelled += 0.75D) {
-            level.sendParticles(CORE, point.x, point.y, point.z, 1, 0.0D, 0.0D, 0.0D, 0.0D);
-            level.sendParticles(GLOW, point.x, point.y, point.z, 1, 0.08D, 0.08D, 0.08D, 0.0D);
+            level.sendParticles(core, point.x, point.y, point.z, 1, 0.0D, 0.0D, 0.0D, 0.0D);
+            level.sendParticles(glow, point.x, point.y, point.z, 1, 0.08D, 0.08D, 0.08D, 0.0D);
             point = point.add(step);
         }
     }

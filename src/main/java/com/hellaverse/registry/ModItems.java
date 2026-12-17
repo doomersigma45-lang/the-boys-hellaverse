@@ -3,6 +3,7 @@ package com.hellaverse.registry;
 import com.hellaverse.HellaverseMod;
 import com.hellaverse.Ring;
 import com.hellaverse.item.AlastorStaffItem;
+import com.hellaverse.item.AngelicSwordItem;
 import com.hellaverse.item.CrowbarItem;
 import com.hellaverse.item.PlayingCardItem;
 import com.hellaverse.item.SpearItem;
@@ -124,6 +125,18 @@ public final class ModItems {
             () -> new ForgeSpawnEggItem(ModEntities.BILLY_BUTCHER_TEMP_V, 0x2E3B55, 0xE04A3A, new Item.Properties()));
     public static final RegistryObject<Item> BLACK_NOIR_COMICS_SPAWN_EGG = ITEMS.register("black_noir_comics_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.BLACK_NOIR_COMICS, 0x0B0B0F, 0xD9C7A5, new Item.Properties()));
+
+    public static final RegistryObject<Item> LUCIFER_SPAWN_EGG = ITEMS.register("lucifer_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.LUCIFER, 0xE8E8EE, 0xC0392B, new Item.Properties()));
+    public static final RegistryObject<Item> HUGHIE_SPAWN_EGG = ITEMS.register("hughie_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.HUGHIE, 0x2F7D4F, 0xE8D8B0, new Item.Properties()));
+    public static final RegistryObject<Item> LUTE_SPAWN_EGG = ITEMS.register("lute_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.LUTE, 0xF2F2F6, 0x7FA7D6, new Item.Properties()));
+    public static final RegistryObject<Item> SWATTO_SPAWN_EGG = ITEMS.register("swatto_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.SWATTO, 0x2E2E36, 0xE8A33A, new Item.Properties()));
+    /** Espada Angelical da Lute: 16 de dano. */
+    public static final RegistryObject<Item> ANGELIC_SWORD = ITEMS.register("angelic_sword",
+            () -> new AngelicSwordItem(new Item.Properties().stacksTo(1)));
 
     public static final RegistryObject<Item> SATAN_SPAWN_EGG = ITEMS.register("satan_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.SATAN, 0xB00000, 0xFFB000, new Item.Properties()));

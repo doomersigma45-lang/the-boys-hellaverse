@@ -72,6 +72,11 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.PLAYING_CARD.get());
                         output.accept(ModItems.BILLY_BUTCHER_TEMP_V_SPAWN_EGG.get());
                         output.accept(ModItems.BLACK_NOIR_COMICS_SPAWN_EGG.get());
+                        output.accept(ModItems.LUCIFER_SPAWN_EGG.get());
+                        output.accept(ModItems.HUGHIE_SPAWN_EGG.get());
+                        output.accept(ModItems.LUTE_SPAWN_EGG.get());
+                        output.accept(ModItems.SWATTO_SPAWN_EGG.get());
+                        output.accept(ModItems.ANGELIC_SWORD.get());
                         output.accept(ModItems.ALASTOR_SPAWN_EGG.get());
                         output.accept(ModItems.ALASTOR_STAFF.get());
                         for (var weapon : new net.minecraft.world.item.Item[] {

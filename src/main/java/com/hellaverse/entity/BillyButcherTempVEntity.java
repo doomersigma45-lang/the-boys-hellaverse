@@ -61,7 +61,7 @@ public class BillyButcherTempVEntity extends PathfinderMob {
     protected void registerGoals() {
         goalSelector.addGoal(0, new FloatGoal(this));
         goalSelector.addGoal(1, new OpenDoorGoal(this, true));
-        goalSelector.addGoal(2, new LaserVisionGoal(this, LASER_DAMAGE));
+        goalSelector.addGoal(2, new LaserVisionGoal(this, LASER_DAMAGE, LaserVisionGoal.YELLOW_CORE, LaserVisionGoal.YELLOW_GLOW));
         goalSelector.addGoal(3, new MeleeAttackGoal(this, 1.25D, true));
         goalSelector.addGoal(5, new WaterAvoidingRandomStrollGoal(this, 0.8D));
         goalSelector.addGoal(6, new LookAtPlayerGoal(this, Player.class, 8.0F));

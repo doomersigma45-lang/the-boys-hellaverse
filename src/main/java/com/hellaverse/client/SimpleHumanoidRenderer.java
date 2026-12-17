@@ -6,6 +6,7 @@ import net.minecraft.client.model.PlayerModel;
 import net.minecraft.client.model.geom.ModelLayers;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.renderer.entity.HumanoidMobRenderer;
+import net.minecraft.client.renderer.entity.layers.ElytraLayer;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.entity.Mob;
 
@@ -25,6 +26,7 @@ public class SimpleHumanoidRenderer<T extends Mob> extends HumanoidMobRenderer<T
     public SimpleHumanoidRenderer(EntityRendererProvider.Context context, String textureName, boolean slim) {
         super(context, new PlayerModel<>(context.bakeLayer(slim ? ModelLayers.PLAYER_SLIM : ModelLayers.PLAYER), slim), 0.5F);
         this.texture = new ResourceLocation(HellaverseMod.MODID, "textures/entity/" + textureName + ".png");
+        addLayer(new ElytraLayer<>(this, context.getModelSet())); // so aparece se o mob tiver elytra no peito
     }
 
     /** Redimensiona o modelo (ex.: 0,65 para criaturas pequenas). */

@@ -42,6 +42,10 @@ import com.hellaverse.entity.BlueFireballEntity;
 import com.hellaverse.entity.CherriBombEntity;
 import com.hellaverse.entity.FrenchieEntity;
 import com.hellaverse.entity.HomelanderEntity;
+import com.hellaverse.entity.HughieEntity;
+import com.hellaverse.entity.LuciferEntity;
+import com.hellaverse.entity.LuteEntity;
+import com.hellaverse.entity.SwattoEntity;
 import com.hellaverse.entity.HomelanderNewEntity;
 import com.hellaverse.entity.KimikoEntity;
 import com.hellaverse.entity.LamplighterEntity;
@@ -373,6 +377,30 @@ public final class ModEntities {
                     .clientTrackingRange(16)
                     .build(HellaverseMod.MODID + ":black_noir_comics"));
 
+    public static final RegistryObject<EntityType<LuciferEntity>> LUCIFER = ENTITY_TYPES.register("lucifer",
+            () -> EntityType.Builder.of(LuciferEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":lucifer"));
+
+    public static final RegistryObject<EntityType<HughieEntity>> HUGHIE = ENTITY_TYPES.register("hughie",
+            () -> EntityType.Builder.of(HughieEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":hughie"));
+
+    public static final RegistryObject<EntityType<LuteEntity>> LUTE = ENTITY_TYPES.register("lute",
+            () -> EntityType.Builder.of(LuteEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":lute"));
+
+    public static final RegistryObject<EntityType<SwattoEntity>> SWATTO = ENTITY_TYPES.register("swatto",
+            () -> EntityType.Builder.of(SwattoEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":swatto"));
+
     public static final RegistryObject<EntityType<RocketEntity>> ROCKET = ENTITY_TYPES.register("rocket",
             () -> EntityType.Builder.<RocketEntity>of(RocketEntity::new, MobCategory.MISC)
                     .sized(0.4F, 0.4F)
@@ -401,6 +429,10 @@ public final class ModEntities {
         event.put(BEELZEBUB.get(), BeelzebubEntity.createAttributes().build());
         event.put(BILLY_BUTCHER_TEMP_V.get(), BillyButcherTempVEntity.createAttributes().build());
         event.put(BLACK_NOIR_COMICS.get(), BlackNoirComicsEntity.createAttributes().build());
+        event.put(LUCIFER.get(), LuciferEntity.createAttributes().build());
+        event.put(HUGHIE.get(), HughieEntity.createAttributes().build());
+        event.put(LUTE.get(), LuteEntity.createAttributes().build());
+        event.put(SWATTO.get(), SwattoEntity.createAttributes().build());
         event.put(BILLY_BUTCHER.get(), BillyButcherEntity.createAttributes().build());
         event.put(BLITZO.get(), BlitzoEntity.createAttributes().build());
         event.put(SATAN.get(), SatanEntity.createAttributes().build());

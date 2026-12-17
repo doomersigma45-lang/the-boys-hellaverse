@@ -15,6 +15,7 @@ public class HellaverseMod {
     public static final String MODID = "hellaverse";
 
     public HellaverseMod() {
+        AttributeLimits.raiseMaxHealthCap(); // bosses com mais de 1024 de vida (Homelander V1, Lucifer, Mammon...)
         IEventBus bus = FMLJavaModLoadingContext.get().getModEventBus();
         ModBlocks.BLOCKS.register(bus);
         ModItems.ITEMS.register(bus);

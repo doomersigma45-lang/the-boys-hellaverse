@@ -308,6 +308,10 @@ Neutro e passivo: só revida quem o atacar. Skin própria.
 ## Swatto
 - **HP 45**, dano 15, **neutro**: só revida quem o atacar. Voa (`compound_v:creative_flight`) e usa uma **elytra** (aparece nas costas). Skin própria.
 
+## Limite de vida
+
+O Minecraft limita a vida máxima a 1024. O mod aumenta esse limite (para 1.000.000) ao iniciar, no cliente e no servidor, para que bosses como Homelander V1 (5000), Lúcifer (1200), Beelzebub, Asmodeus, Mammon e Satan tenham a vida configurada. Se o log mostrar `Nao foi possivel encontrar o limite de vida maxima`, outro mod ou versão mudou a classe do atributo.
+
 ## Armas e munições
 
 Na aba criativa (e por receita de craft). Cada tiro gasta 1 munição do tipo da arma, que fica no inventário (ou na mão secundária). No criativo não gasta. Armas automáticas atiram enquanto o botão direito estiver pressionado.

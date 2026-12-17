@@ -4,6 +4,7 @@ import com.hellaverse.HellaverseMod;
 import com.hellaverse.Ring;
 import com.hellaverse.item.AlastorStaffItem;
 import com.hellaverse.item.CrowbarItem;
+import com.hellaverse.item.PlayingCardItem;
 import com.hellaverse.item.SpearItem;
 import com.hellaverse.item.GunItem;
 import com.hellaverse.item.RingKeyItem;
@@ -104,6 +105,18 @@ public final class ModItems {
             () -> new ForgeSpawnEggItem(ModEntities.MILLIE, 0xD8D8D8, 0xC0392B, new Item.Properties()));
     public static final RegistryObject<Item> LOONA_SPAWN_EGG = ITEMS.register("loona_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.LOONA, 0xE6E6EE, 0x3A3F5C, new Item.Properties()));
+
+    public static final RegistryObject<Item> STOLAS_SPAWN_EGG = ITEMS.register("stolas_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.STOLAS, 0x3B1A5A, 0xC0392B, new Item.Properties()));
+    public static final RegistryObject<Item> HUSK_SPAWN_EGG = ITEMS.register("husk_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.HUSK, 0xC0392B, 0xF4F4F4, new Item.Properties()));
+    public static final RegistryObject<Item> BLACK_NOIR_2_SPAWN_EGG = ITEMS.register("black_noir_2_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.BLACK_NOIR_2, 0x101010, 0xA0A0A8, new Item.Properties()));
+    public static final RegistryObject<Item> MOTHERS_MILK_SPAWN_EGG = ITEMS.register("mothers_milk_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.MOTHERS_MILK, 0x4A4A4A, 0xE0C080, new Item.Properties()));
+    /** Carta de baralho: aparencia do projetil do Husk. */
+    public static final RegistryObject<Item> PLAYING_CARD = ITEMS.register("playing_card",
+            () -> new PlayingCardItem(new Item.Properties()));
 
     public static final RegistryObject<Item> SATAN_SPAWN_EGG = ITEMS.register("satan_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.SATAN, 0xB00000, 0xFFB000, new Item.Properties()));

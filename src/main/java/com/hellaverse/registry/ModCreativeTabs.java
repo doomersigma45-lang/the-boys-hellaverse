@@ -64,6 +64,11 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.STARLIGHT_SPAWN_EGG.get());
                         output.accept(ModItems.MILLIE_SPAWN_EGG.get());
                         output.accept(ModItems.LOONA_SPAWN_EGG.get());
+                        output.accept(ModItems.STOLAS_SPAWN_EGG.get());
+                        output.accept(ModItems.HUSK_SPAWN_EGG.get());
+                        output.accept(ModItems.BLACK_NOIR_2_SPAWN_EGG.get());
+                        output.accept(ModItems.MOTHERS_MILK_SPAWN_EGG.get());
+                        output.accept(ModItems.PLAYING_CARD.get());
                         output.accept(ModItems.ALASTOR_SPAWN_EGG.get());
                         output.accept(ModItems.ALASTOR_STAFF.get());
                         for (var weapon : new net.minecraft.world.item.Item[] {

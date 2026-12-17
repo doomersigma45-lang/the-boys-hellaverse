@@ -6,7 +6,13 @@ import com.hellaverse.entity.AdamEntity;
 import com.hellaverse.entity.CarmillaEntity;
 import com.hellaverse.entity.FirecrackerEntity;
 import com.hellaverse.entity.FizzEntity;
+import com.hellaverse.entity.BlackNoir2Entity;
+import com.hellaverse.entity.CardEntity;
 import com.hellaverse.entity.GoldBarEntity;
+import com.hellaverse.entity.HuskEntity;
+import com.hellaverse.entity.MeteorEntity;
+import com.hellaverse.entity.MothersMilkEntity;
+import com.hellaverse.entity.StolasEntity;
 import com.hellaverse.entity.JackFromJupiterEntity;
 import com.hellaverse.entity.LoonaEntity;
 import com.hellaverse.entity.MillieEntity;
@@ -297,7 +303,7 @@ public final class ModEntities {
 
     public static final RegistryObject<EntityType<MillieEntity>> MILLIE = ENTITY_TYPES.register("millie",
             () -> EntityType.Builder.of(MillieEntity::new, MobCategory.CREATURE)
-                    .sized(0.6F, 1.8F)
+                    .sized(0.5F, 1.4F)
                     .clientTrackingRange(16)
                     .build(HellaverseMod.MODID + ":millie"));
 
@@ -306,6 +312,44 @@ public final class ModEntities {
                     .sized(0.6F, 1.8F)
                     .clientTrackingRange(16)
                     .build(HellaverseMod.MODID + ":loona"));
+
+    public static final RegistryObject<EntityType<StolasEntity>> STOLAS = ENTITY_TYPES.register("stolas",
+            () -> EntityType.Builder.of(StolasEntity::new, MobCategory.MONSTER)
+                    .sized(0.9F, 2.4F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":stolas"));
+
+    public static final RegistryObject<EntityType<HuskEntity>> HUSK = ENTITY_TYPES.register("husk",
+            () -> EntityType.Builder.of(HuskEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":husk"));
+
+    public static final RegistryObject<EntityType<BlackNoir2Entity>> BLACK_NOIR_2 = ENTITY_TYPES.register("black_noir_2",
+            () -> EntityType.Builder.of(BlackNoir2Entity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":black_noir_2"));
+
+    public static final RegistryObject<EntityType<MothersMilkEntity>> MOTHERS_MILK = ENTITY_TYPES.register("mothers_milk",
+            () -> EntityType.Builder.of(MothersMilkEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":mothers_milk"));
+
+    public static final RegistryObject<EntityType<MeteorEntity>> METEOR = ENTITY_TYPES.register("meteor",
+            () -> EntityType.Builder.<MeteorEntity>of(MeteorEntity::new, MobCategory.MISC)
+                    .sized(0.5F, 0.5F)
+                    .clientTrackingRange(4)
+                    .updateInterval(10)
+                    .build(HellaverseMod.MODID + ":meteor"));
+
+    public static final RegistryObject<EntityType<CardEntity>> CARD = ENTITY_TYPES.register("card",
+            () -> EntityType.Builder.<CardEntity>of(CardEntity::new, MobCategory.MISC)
+                    .sized(0.5F, 0.5F)
+                    .clientTrackingRange(4)
+                    .updateInterval(10)
+                    .build(HellaverseMod.MODID + ":card"));
 
     public static final RegistryObject<EntityType<RocketEntity>> ROCKET = ENTITY_TYPES.register("rocket",
             () -> EntityType.Builder.<RocketEntity>of(RocketEntity::new, MobCategory.MISC)
@@ -354,6 +398,10 @@ public final class ModEntities {
         event.put(STARLIGHT.get(), StarlightEntity.createAttributes().build());
         event.put(MILLIE.get(), MillieEntity.createAttributes().build());
         event.put(LOONA.get(), LoonaEntity.createAttributes().build());
+        event.put(STOLAS.get(), StolasEntity.createAttributes().build());
+        event.put(HUSK.get(), HuskEntity.createAttributes().build());
+        event.put(BLACK_NOIR_2.get(), BlackNoir2Entity.createAttributes().build());
+        event.put(MOTHERS_MILK.get(), MothersMilkEntity.createAttributes().build());
         event.put(ADAM.get(), AdamEntity.createAttributes().build());
         event.put(SOLDIER_BOY.get(), SoldierBoyEntity.createAttributes().build());
     }

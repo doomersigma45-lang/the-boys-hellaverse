@@ -4,6 +4,7 @@ import java.util.EnumSet;
 import java.util.LinkedHashSet;
 import java.util.Set;
 import net.minecraft.core.particles.DustParticleOptions;
+import net.minecraft.core.particles.ParticleOptions;
 import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.sounds.SoundEvents;
@@ -20,6 +21,8 @@ public class GreenLaserGoal extends Goal {
     private static final int FIRE_TICKS = 40;
     private static final int HIT_INTERVAL = 10;
     private static final DustParticleOptions GREEN = new DustParticleOptions(new Vector3f(0.1F, 0.9F, 0.2F), 1.5F);
+    private final DustParticleOptions dust;
+    private final ParticleOptions accent;
 
     private final Mob mob;
     private final float damage;
@@ -29,6 +32,14 @@ public class GreenLaserGoal extends Goal {
     private int firing;
 
     public GreenLaserGoal(Mob mob, float damagePerHit, double maxRange, int cooldownTicks) {
+        this(mob, damagePerHit, maxRange, cooldownTicks, GREEN, ParticleTypes.HAPPY_VILLAGER);
+    }
+
+    /** Variante com cor e particula de destaque proprias (ex.: magia roxa). */
+    public GreenLaserGoal(Mob mob, float damagePerHit, double maxRange, int cooldownTicks,
+                          DustParticleOptions dust, ParticleOptions accent) {
+        this.dust = dust;
+        this.accent = accent;
         this.mob = mob;
         this.damage = damagePerHit;
         this.maxRange = maxRange;
@@ -84,9 +95,9 @@ public class GreenLaserGoal extends Goal {
         boolean pulse = firing % HIT_INTERVAL == 0;
         Set<LivingEntity> hit = new LinkedHashSet<>();
         for (double travelled = 0.0D; travelled < length; travelled += 0.5D) {
-            level.sendParticles(GREEN, point.x, point.y, point.z, 2, 0.04D, 0.04D, 0.04D, 0.0D);
+            level.sendParticles(dust, point.x, point.y, point.z, 2, 0.04D, 0.04D, 0.04D, 0.0D);
             if (travelled % 2.0D == 0.0D) {
-                level.sendParticles(ParticleTypes.HAPPY_VILLAGER, point.x, point.y, point.z, 1, 0.1D, 0.1D, 0.1D, 0.0D);
+                level.sendParticles(accent, point.x, point.y, point.z, 1, 0.1D, 0.1D, 0.1D, 0.0D);
             }
             if (pulse && travelled % 1.0D == 0.0D) {
                 hit.addAll(level.getEntitiesOfClass(LivingEntity.class,

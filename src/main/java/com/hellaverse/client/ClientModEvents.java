@@ -93,9 +93,19 @@ public final class ClientModEvents {
         event.registerEntityRenderer(ModEntities.STARLIGHT.get(),
                 context -> new SimpleHumanoidRenderer<>(context, "starlight"));
         event.registerEntityRenderer(ModEntities.MILLIE.get(),
-                context -> new SimpleHumanoidRenderer<>(context, "millie"));
+                context -> new SimpleHumanoidRenderer<>(context, "millie").withScale(0.78F));
         event.registerEntityRenderer(ModEntities.LOONA.get(),
                 context -> new SimpleHumanoidRenderer<>(context, "loona", true));
+        event.registerEntityRenderer(ModEntities.STOLAS.get(),
+                context -> new SimpleHumanoidRenderer<>(context, "stolas").withScale(1.3F));
+        event.registerEntityRenderer(ModEntities.HUSK.get(),
+                context -> new SimpleHumanoidRenderer<>(context, "husk", true));
+        event.registerEntityRenderer(ModEntities.BLACK_NOIR_2.get(),
+                context -> new SimpleHumanoidRenderer<>(context, "black_noir_2"));
+        event.registerEntityRenderer(ModEntities.MOTHERS_MILK.get(),
+                context -> new SimpleHumanoidRenderer<>(context, "mothers_milk"));
+        event.registerEntityRenderer(ModEntities.METEOR.get(), NoopRenderer::new);
+        event.registerEntityRenderer(ModEntities.CARD.get(), ThrownItemRenderer::new);
         event.registerEntityRenderer(ModEntities.ROCKET.get(), ThrownItemRenderer::new);
         event.registerEntityRenderer(ModEntities.WEB_WEAVER.get(),
                 context -> new SimpleHumanoidRenderer<>(context, "web_weaver"));

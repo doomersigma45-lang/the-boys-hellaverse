@@ -264,10 +264,26 @@ Neutro e passivo: só revida quem o atacar. Skin própria.
 - **Feixes de luz** (6 de dano por pulso, até 32 blocos): só funcionam quando há luz no local dela (luminosidade 8 ou mais).
 
 ## Millie
-- **HP 14**, **neutra**: só revida quem a atacar. **Machado de netherite** (10 de dano) e velocidade maior que a de um jogador (0,4). Skin própria.
+- **HP 14**, **neutra**: só revida quem a atacar. **Machado de netherite** (10 de dano) e velocidade maior que a de um jogador (0,4). Tamanho do Moxxie. Skin própria.
 
 ## Loona
 - **HP 21**, dano 5, **neutra**: só revida quem a atacar. Mais rápida que um jogador (velocidade 0,42). Skin própria (braço fino).
+
+## Stolas
+- **Boss**, **HP 666**, dano 45, hostil a jogadores. Skin própria.
+- **Meteoros vermelhos** (20 de dano em área, sem destruir blocos), **feixes de magia roxo escuro** (12 por pulso) e **feixes de fogo** (8 por pulso).
+- **Campo de força**: ao ser ferido fica **invulnerável por 5 s** (recarga de 15 s).
+- **Segunda forma** com metade da vida: +50% de dano, +30% de velocidade, 6 meteoros por rodada (em vez de 3), campo de força imediato e partículas de fogo azul.
+
+## Husk
+- **HP 80**, dano 7,5, **neutro**: só revida quem o atacar. **Voa**, **teletransporta** (para perto do alvo) e joga **cartas de baralho** (7,5 de dano, a cada 1 s). Skin própria (braço fino).
+
+## Black Noir 2
+- **HP 45**, dano 8 (espada de netherite Afiação 7), **neutro**: só revida quem o atacar. **Quebra blocos** no caminho até o alvo.
+- Em combate, de vez em quando fica **paralisado por 3 s** (não anda nem ataca). Skin própria.
+
+## Mother's Milk
+- **HP 35**, dano 5, **neutro**: só revida quem o atacar. Abre portas e atira de **AK-47** (alvo a mais de 12 blocos) ou **revólver** (de perto). Skin própria.
 
 ## Armas e munições
 

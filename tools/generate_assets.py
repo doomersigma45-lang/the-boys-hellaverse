@@ -188,6 +188,7 @@ WEAPON_NAMES = {  # id: (en, pt)
     "alastor_staff": ("Alastor's Staff", "Cajado do Alastor"),
     "crowbar": ("Crowbar", "Pé de Cabra"),
     "spear": ("Spear", "Lança"),
+    "playing_card": ("Playing Card", "Carta de Baralho"),
     "lighter": ("Lamplighter's Lighter", "Isqueiro do Lamplighter"),
     "soldier_boy_shield": ("Soldier Boy's Shield", "Escudo do Soldier Boy"),
 }
@@ -255,7 +256,7 @@ def gen_lang():
                         ("lamplighter", "Lamplighter"), ("cherri_bomb", "Cherri Bomb"),
                         ("alastor", "Alastor"), ("frenchie", "Frenchie"), ("moxxie", "Moxxie"), ("asmodeus", "Asmodeus"), ("vox", "Vox"), ("stormfront", "Stormfront"), ("beelzebub", "Beelzebub"), ("billy_butcher", "Billy Butcher"), ("blitzo", "Blitzo"), ("satan", "Satan"), ("bombsight", "Bombsight"),
                         ("ryan", "Ryan"), ("octavia", "Octavia"),
-                        ("a_train", "A-Train"), ("emberlynn_pinkle", "Emberlynn Pinkle"), ("the_deep", "The Deep"), ("carmilla", "Carmilla"), ("valentino", "Valentino"), ("mammon", "Mammon"), ("queen_maeve", "Queen Maeve"), ("velvette", "Velvette"), ("fizz", "Fizz"), ("firecracker", "Firecracker"), ("jack_from_jupiter", "Jack from Jupiter"), ("vaggie", "Vaggie"), ("translucent", "Translucent"), ("starlight", "Starlight"), ("millie", "Millie"), ("loona", "Loona")):
+                        ("a_train", "A-Train"), ("emberlynn_pinkle", "Emberlynn Pinkle"), ("the_deep", "The Deep"), ("carmilla", "Carmilla"), ("valentino", "Valentino"), ("mammon", "Mammon"), ("queen_maeve", "Queen Maeve"), ("velvette", "Velvette"), ("fizz", "Fizz"), ("firecracker", "Firecracker"), ("jack_from_jupiter", "Jack from Jupiter"), ("vaggie", "Vaggie"), ("translucent", "Translucent"), ("starlight", "Starlight"), ("millie", "Millie"), ("loona", "Loona"), ("stolas", "Stolas"), ("husk", "Husk"), ("black_noir_2", "Black Noir 2"), ("mothers_milk", "Mother's Milk")):
         en[f"entity.{MOD}.{ent}"] = label
         pt[f"entity.{MOD}.{ent}"] = label
         en[f"item.{MOD}.{ent}_spawn_egg"] = f"{label} Spawn Egg"
@@ -360,7 +361,7 @@ def gen_tags():
 
 
 # Personagens com skin propria (textures/entity/<nome>.png e mantida a mao, nao e gerada aqui).
-CHARACTERS = ("black_noir", "homelander", "kimiko", "web_weaver", "adam", "soldier_boy", "lamplighter", "cherri_bomb", "alastor", "frenchie", "moxxie", "asmodeus", "vox", "stormfront", "beelzebub", "billy_butcher", "blitzo", "satan", "bombsight", "ryan", "octavia", "a_train", "emberlynn_pinkle", "the_deep", "carmilla", "valentino", "mammon", "queen_maeve", "velvette", "fizz", "firecracker", "jack_from_jupiter", "vaggie", "translucent", "starlight", "millie", "loona")
+CHARACTERS = ("black_noir", "homelander", "kimiko", "web_weaver", "adam", "soldier_boy", "lamplighter", "cherri_bomb", "alastor", "frenchie", "moxxie", "asmodeus", "vox", "stormfront", "beelzebub", "billy_butcher", "blitzo", "satan", "bombsight", "ryan", "octavia", "a_train", "emberlynn_pinkle", "the_deep", "carmilla", "valentino", "mammon", "queen_maeve", "velvette", "fizz", "firecracker", "jack_from_jupiter", "vaggie", "translucent", "starlight", "millie", "loona", "stolas", "husk", "black_noir_2", "mothers_milk")
 
 
 def gen_characters():
@@ -456,7 +457,24 @@ def gen_spear_model():
                {"parent": "minecraft:item/handheld", "textures": {"layer0": f"{MOD}:item/spear"}})
 
 
+def gen_playing_card():
+    """Carta de baralho (16x16): carta branca com borda e um naipe vermelho."""
+    img = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
+    px = img.load()
+    white, edge, red = (245, 245, 245, 255), (60, 60, 70, 255), (200, 30, 40, 255)
+    for x in range(4, 12):
+        for y in range(1, 15):
+            px[x, y] = edge if x in (4, 11) or y in (1, 14) else white
+    for (x, y) in ((6, 6), (7, 6), (9, 6), (10, 6), (6, 7), (7, 7), (8, 7), (9, 7), (10, 7),
+                   (6, 8), (7, 8), (8, 8), (9, 8), (10, 8), (7, 9), (8, 9), (9, 9), (8, 10)):
+        px[x, y] = red
+    img.save(f"{ASSETS}/textures/item/playing_card.png")
+    write_json(f"{ASSETS}/models/item/playing_card.json",
+               {"parent": "minecraft:item/generated", "textures": {"layer0": f"{MOD}:item/playing_card"}})
+
+
 def main():
+    gen_playing_card()
     gen_spear_model()
     gen_crowbar()
     gen_solid_skins()

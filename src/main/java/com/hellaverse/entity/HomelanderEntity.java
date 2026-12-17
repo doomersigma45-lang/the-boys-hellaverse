@@ -34,8 +34,8 @@ import net.minecraft.world.phys.Vec3;
  * e abre portas / quebra blocos no caminho enquanto persegue um alvo.
  */
 public class HomelanderEntity extends PathfinderMob {
-    public static final double MAX_HEALTH = 1000.0D;
-    public static final double ATTACK_DAMAGE = 150.0D;
+    public static final double MAX_HEALTH = 5000.0D;
+    public static final double ATTACK_DAMAGE = 350.0D;
     /** Todo dano recebido e multiplicado por isto (-40%), alem da Resistencia II. */
     private static final float DAMAGE_TAKEN_FACTOR = 0.6F;
     /** Dano por pulso do laser (um pulso a cada 5 ticks durante o disparo). */

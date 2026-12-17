@@ -14,6 +14,7 @@ import net.minecraft.world.BossEvent;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.ai.attributes.AttributeInstance;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
@@ -29,6 +30,7 @@ import net.minecraft.world.entity.ai.goal.target.HurtByTargetGoal;
 import net.minecraft.world.entity.ai.goal.target.NearestAttackableTargetGoal;
 import net.minecraft.world.entity.ai.navigation.GroundPathNavigation;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.projectile.Projectile;
 import net.minecraft.world.level.Level;
 import org.joml.Vector3f;
 
@@ -41,6 +43,8 @@ public class StolasEntity extends AbstractBossEntity {
     public static final double ATTACK_DAMAGE = 45.0D;
     private static final UUID PHASE2_DAMAGE_ID = UUID.fromString("7c2f0b1e-4a9d-4e53-8b6a-1d3e5f7a9c01");
     private static final UUID PHASE2_SPEED_ID = UUID.fromString("7c2f0b1e-4a9d-4e53-8b6a-1d3e5f7a9c02");
+    /** Todo dano recebido e multiplicado por isto (-15%). */
+    private static final float DAMAGE_TAKEN_FACTOR = 0.85F;
     private static final int FIELD_TICKS = 100;
     private static final int FIELD_COOLDOWN = 300;
     private static final DustParticleOptions MAGIC = new DustParticleOptions(new Vector3f(0.3F, 0.03F, 0.45F), 1.6F);
@@ -119,6 +123,18 @@ public class StolasEntity extends AbstractBossEntity {
                 playSound(SoundEvents.AMETHYST_BLOCK_HIT, 1.0F, 0.5F);
             }
             return false;
+        }
+        if (!source.is(DamageTypeTags.BYPASSES_INVULNERABILITY)) {
+            if (source.is(DamageTypeTags.IS_PROJECTILE) || source.is(DamageTypeTags.IS_EXPLOSION)
+                    || source.getDirectEntity() instanceof Projectile) {
+                // Imune a projeteis e explosoes; quem atirou vira alvo.
+                if (source.getEntity() instanceof LivingEntity attacker && attacker != this
+                        && !(attacker instanceof Player p && (p.isCreative() || p.isSpectator()))) {
+                    setTarget(attacker);
+                }
+                return false;
+            }
+            amount *= DAMAGE_TAKEN_FACTOR;
         }
         boolean hurt = super.hurt(source, amount);
         if (hurt && isAlive() && level().getGameTime() >= fieldReadyTime && !isFieldUp()) {

@@ -7,6 +7,8 @@ import com.hellaverse.item.AngelicSwordItem;
 import com.hellaverse.item.CrowbarItem;
 import com.hellaverse.item.PlayingCardItem;
 import com.hellaverse.item.SpearItem;
+import com.hellaverse.item.TekKnightArmorItem;
+import net.minecraft.world.item.ArmorItem;
 import com.hellaverse.item.GunItem;
 import com.hellaverse.item.RingKeyItem;
 import com.hellaverse.item.RpgItem;
@@ -95,6 +97,16 @@ public final class ModItems {
     /** Lanca da Vaggie: 12 de dano, alcance de ~10 blocos. */
     public static final RegistryObject<Item> SPEAR = ITEMS.register("spear",
             () -> new SpearItem(new Item.Properties().stacksTo(1)));
+    public static final RegistryObject<Item> TEK_KNIGHT_HELMET = ITEMS.register("tek_knight_helmet",
+            () -> new TekKnightArmorItem(ArmorItem.Type.HELMET));
+    public static final RegistryObject<Item> TEK_KNIGHT_CHESTPLATE = ITEMS.register("tek_knight_chestplate",
+            () -> new TekKnightArmorItem(ArmorItem.Type.CHESTPLATE));
+    public static final RegistryObject<Item> TEK_KNIGHT_LEGGINGS = ITEMS.register("tek_knight_leggings",
+            () -> new TekKnightArmorItem(ArmorItem.Type.LEGGINGS));
+    public static final RegistryObject<Item> TEK_KNIGHT_BOOTS = ITEMS.register("tek_knight_boots",
+            () -> new TekKnightArmorItem(ArmorItem.Type.BOOTS));
+    public static final RegistryObject<Item> ROBERT_VERNON_SPAWN_EGG = ITEMS.register("robert_vernon_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.ROBERT_VERNON, 0x101A67, 0x000003, new Item.Properties()));
     public static final RegistryObject<Item> JACK_FROM_JUPITER_SPAWN_EGG = ITEMS.register("jack_from_jupiter_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.JACK_FROM_JUPITER, 0xE8651A, 0xB5121B, new Item.Properties()));
     public static final RegistryObject<Item> VAGGIE_SPAWN_EGG = ITEMS.register("vaggie_spawn_egg",

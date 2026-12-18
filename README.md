@@ -312,6 +312,13 @@ Neutro e passivo: só revida quem o atacar. Skin própria.
 
 O Minecraft limita a vida máxima a 1024. O mod aumenta esse limite (para 1.000.000) ao iniciar, no cliente e no servidor, para que bosses como Homelander V1 (5000), Lúcifer (6666), Beelzebub, Asmodeus, Mammon e Satan tenham a vida configurada. Se o log mostrar `Nao foi possivel encontrar o limite de vida maxima`, outro mod ou versão mudou a classe do atributo.
 
+## Robert Vernon e a armadura Tek-Knight
+
+- **Robert Vernon** (20 de vida): neutro, abre portas. Em combate veste a armadura Tek-Knight (só os efeitos passivos: Força III, Haste V, Resistência III e imunidade a projéteis; ele não voa nem dispara mísseis). Ao morrer dropa a armadura completa, 5 blocos de esmeralda e 7 diamantes.
+- **Armadura Tek-Knight** (4 peças, ~3x a netherita; o jogo limita o atributo de armadura em 30): com o conjunto completo você voa como no criativo (partículas de fogo nas costas), ganha Força III, Haste V, Resistência III e fica imune a projéteis. Tecla **R** (configurável) dispara mísseis: 50 de dano + explosão 3x a de um creeper.
+- **Bombsight**: a explosão do salto agora é 12x maior (poder 36) — pode causar lag e destruição enorme.
+- **Meteoros do Stolas** agora são blocos de magma.
+
 ## Armas e munições
 
 Na aba criativa (e por receita de craft). Cada tiro gasta 1 munição do tipo da arma, que fica no inventário (ou na mão secundária). No criativo não gasta. Armas automáticas atiram enquanto o botão direito estiver pressionado.

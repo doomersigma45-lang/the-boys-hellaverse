@@ -6,7 +6,9 @@ import com.hellaverse.registry.ModCreativeTabs;
 import com.hellaverse.registry.ModEntities;
 import com.hellaverse.registry.ModFeatures;
 import com.hellaverse.registry.ModItems;
+import com.hellaverse.net.ModNetwork;
 import net.minecraftforge.eventbus.api.IEventBus;
+import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
 
@@ -23,5 +25,6 @@ public class HellaverseMod {
         ModFeatures.FEATURES.register(bus);
         ModChunkGenerators.CHUNK_GENERATORS.register(bus);
         ModCreativeTabs.TABS.register(bus);
+        bus.addListener((FMLCommonSetupEvent e) -> e.enqueueWork(ModNetwork::register));
     }
 }

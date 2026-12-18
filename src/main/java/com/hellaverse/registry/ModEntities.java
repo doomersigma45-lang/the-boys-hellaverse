@@ -43,6 +43,8 @@ import com.hellaverse.entity.CherriBombEntity;
 import com.hellaverse.entity.FrenchieEntity;
 import com.hellaverse.entity.HomelanderEntity;
 import com.hellaverse.entity.HughieEntity;
+import com.hellaverse.entity.RobertVernonEntity;
+import com.hellaverse.entity.TekMissileEntity;
 import com.hellaverse.entity.LuciferEntity;
 import com.hellaverse.entity.LuteEntity;
 import com.hellaverse.entity.SwattoEntity;
@@ -358,6 +360,19 @@ public final class ModEntities {
                     .updateInterval(10)
                     .build(HellaverseMod.MODID + ":meteor"));
 
+    public static final RegistryObject<EntityType<TekMissileEntity>> TEK_MISSILE = ENTITY_TYPES.register("tek_missile",
+            () -> EntityType.Builder.<TekMissileEntity>of(TekMissileEntity::new, MobCategory.MISC)
+                    .sized(0.5F, 0.5F)
+                    .clientTrackingRange(8)
+                    .updateInterval(2)
+                    .build(HellaverseMod.MODID + ":tek_missile"));
+
+    public static final RegistryObject<EntityType<RobertVernonEntity>> ROBERT_VERNON = ENTITY_TYPES.register("robert_vernon",
+            () -> EntityType.Builder.of(RobertVernonEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":robert_vernon"));
+
     public static final RegistryObject<EntityType<CardEntity>> CARD = ENTITY_TYPES.register("card",
             () -> EntityType.Builder.<CardEntity>of(CardEntity::new, MobCategory.MISC)
                     .sized(0.5F, 0.5F)
@@ -430,6 +445,7 @@ public final class ModEntities {
         event.put(BILLY_BUTCHER_TEMP_V.get(), BillyButcherTempVEntity.createAttributes().build());
         event.put(BLACK_NOIR_COMICS.get(), BlackNoirComicsEntity.createAttributes().build());
         event.put(LUCIFER.get(), LuciferEntity.createAttributes().build());
+        event.put(ROBERT_VERNON.get(), RobertVernonEntity.createAttributes().build());
         event.put(HUGHIE.get(), HughieEntity.createAttributes().build());
         event.put(LUTE.get(), LuteEntity.createAttributes().build());
         event.put(SWATTO.get(), SwattoEntity.createAttributes().build());

@@ -27,7 +27,7 @@ public class BombsightEntity extends AbstractBossEntity {
     public static final double ATTACK_DAMAGE = 45.0D;
     /** Resistencia III = amplificador 2 (e o unico efeito dele). Ajuste aqui para mais ou menos resistencia. */
     private static final int RESISTANCE_AMPLIFIER = 2;
-    private static final float SLAM_EXPLOSION_POWER = 3.0F;
+    private static final float SLAM_EXPLOSION_POWER = 36.0F;
     private static final float SLAM_EXPLOSION_CHANCE = 0.6F;
 
     public BombsightEntity(EntityType<? extends BombsightEntity> type, Level level) {

@@ -9,6 +9,7 @@ import net.minecraft.client.renderer.entity.ThrownItemRenderer;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.client.event.EntityRenderersEvent;
 import net.minecraftforge.client.event.RegisterDimensionSpecialEffectsEvent;
+import net.minecraftforge.client.event.RegisterKeyMappingsEvent;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 
@@ -106,7 +107,10 @@ public final class ClientModEvents {
                 context -> new SimpleHumanoidRenderer<>(context, "black_noir_2"));
         event.registerEntityRenderer(ModEntities.MOTHERS_MILK.get(),
                 context -> new SimpleHumanoidRenderer<>(context, "mothers_milk"));
-        event.registerEntityRenderer(ModEntities.METEOR.get(), NoopRenderer::new);
+        event.registerEntityRenderer(ModEntities.METEOR.get(), context -> new ThrownItemRenderer<>(context, 3.0F, true));
+        event.registerEntityRenderer(ModEntities.TEK_MISSILE.get(), context -> new ThrownItemRenderer<>(context, 1.5F, true));
+        event.registerEntityRenderer(ModEntities.ROBERT_VERNON.get(),
+                context -> new SimpleHumanoidRenderer<>(context, "robert_vernon"));
         event.registerEntityRenderer(ModEntities.CARD.get(), ThrownItemRenderer::new);
         event.registerEntityRenderer(ModEntities.BILLY_BUTCHER_TEMP_V.get(),
                 context -> new SimpleHumanoidRenderer<>(context, "billy_butcher")); // mesma skin do Billy Butcher
@@ -128,5 +132,10 @@ public final class ClientModEvents {
     @SubscribeEvent
     public static void registerDimensionEffects(RegisterDimensionSpecialEffectsEvent event) {
         event.register(PrideSkyEffects.ID, new PrideSkyEffects());
+    }
+
+    @SubscribeEvent
+    public static void registerKeys(RegisterKeyMappingsEvent event) {
+        event.register(ModKeys.TEK_MISSILE);
     }
 }

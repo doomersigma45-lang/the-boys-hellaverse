@@ -180,6 +180,10 @@ def pixel_art(shapes):
 
 
 WEAPON_NAMES = {  # id: (en, pt)
+    "tek_knight_helmet": ("Tek-Knight Helmet", "Capacete Tek-Knight"),
+    "tek_knight_chestplate": ("Tek-Knight Chestplate", "Peitoral Tek-Knight"),
+    "tek_knight_leggings": ("Tek-Knight Leggings", "Calças Tek-Knight"),
+    "tek_knight_boots": ("Tek-Knight Boots", "Botas Tek-Knight"),
     "revolver": ("Revolver", "Revólver"), "uzi": ("Uzi", "Uzi"), "ak47": ("AK-47", "AK-47"),
     "sniper": ("Sniper Rifle", "Rifle Sniper"), "rpg": ("RPG", "RPG"),
     "pistol_ammo": ("Pistol Ammo", "Munição de Pistola"), "smg_ammo": ("SMG Ammo", "Munição de Submetralhadora"),
@@ -257,7 +261,7 @@ def gen_lang():
                         ("lamplighter", "Lamplighter"), ("cherri_bomb", "Cherri Bomb"),
                         ("alastor", "Alastor"), ("frenchie", "Frenchie"), ("moxxie", "Moxxie"), ("asmodeus", "Asmodeus"), ("vox", "Vox"), ("stormfront", "Stormfront"), ("beelzebub", "Beelzebub"), ("billy_butcher", "Billy Butcher"), ("blitzo", "Blitzo"), ("satan", "Satan"), ("bombsight", "Bombsight"),
                         ("ryan", "Ryan"), ("octavia", "Octavia"),
-                        ("a_train", "A-Train"), ("emberlynn_pinkle", "Emberlynn Pinkle"), ("the_deep", "The Deep"), ("carmilla", "Carmilla"), ("valentino", "Valentino"), ("mammon", "Mammon"), ("queen_maeve", "Queen Maeve"), ("velvette", "Velvette"), ("fizz", "Fizz"), ("firecracker", "Firecracker"), ("jack_from_jupiter", "Jack from Jupiter"), ("vaggie", "Vaggie"), ("translucent", "Translucent"), ("starlight", "Starlight"), ("millie", "Millie"), ("loona", "Loona"), ("stolas", "Stolas"), ("husk", "Husk"), ("black_noir_2", "Black Noir 2"), ("mothers_milk", "Mother's Milk"), ("billy_butcher_temp_v", "Billy Butcher Temp-V"), ("black_noir_comics", "Black Noir Comics"), ("lucifer", "Lucifer"), ("hughie", "Hughie"), ("lute", "Lute"), ("swatto", "Swatto")):
+                        ("a_train", "A-Train"), ("emberlynn_pinkle", "Emberlynn Pinkle"), ("the_deep", "The Deep"), ("carmilla", "Carmilla"), ("valentino", "Valentino"), ("mammon", "Mammon"), ("queen_maeve", "Queen Maeve"), ("velvette", "Velvette"), ("fizz", "Fizz"), ("firecracker", "Firecracker"), ("jack_from_jupiter", "Jack from Jupiter"), ("vaggie", "Vaggie"), ("translucent", "Translucent"), ("starlight", "Starlight"), ("millie", "Millie"), ("loona", "Loona"), ("stolas", "Stolas"), ("husk", "Husk"), ("black_noir_2", "Black Noir 2"), ("mothers_milk", "Mother's Milk"), ("billy_butcher_temp_v", "Billy Butcher Temp-V"), ("black_noir_comics", "Black Noir Comics"), ("lucifer", "Lucifer"), ("hughie", "Hughie"), ("lute", "Lute"), ("swatto", "Swatto"), ("robert_vernon", "Robert Vernon")):
         en[f"entity.{MOD}.{ent}"] = label
         pt[f"entity.{MOD}.{ent}"] = label
         en[f"item.{MOD}.{ent}_spawn_egg"] = f"{label} Spawn Egg"
@@ -265,6 +269,10 @@ def gen_lang():
     for wid, (w_en, w_pt) in WEAPON_NAMES.items():
         en[f"item.{MOD}.{wid}"] = w_en
         pt[f"item.{MOD}.{wid}"] = w_pt
+    en["key.hellaverse.tek_missile"] = "Tek-Knight missile"
+    pt["key.hellaverse.tek_missile"] = "Míssil Tek-Knight"
+    en["key.categories.hellaverse"] = "The Boys Hellaverse"
+    pt["key.categories.hellaverse"] = "The Boys Hellaverse"
     en[f"entity.{MOD}.shadow_demon"] = "Shadow Demon"
     pt[f"entity.{MOD}.shadow_demon"] = "Demônio de Sombra"
     en[f"tooltip.{MOD}.alastor_staff"] = "Right-click: summons shadow demons that protect you"
@@ -362,7 +370,7 @@ def gen_tags():
 
 
 # Personagens com skin propria (textures/entity/<nome>.png e mantida a mao, nao e gerada aqui).
-CHARACTERS = ("black_noir", "homelander", "homelander_new", "kimiko", "web_weaver", "adam", "soldier_boy", "lamplighter", "cherri_bomb", "alastor", "frenchie", "moxxie", "asmodeus", "vox", "stormfront", "beelzebub", "billy_butcher", "blitzo", "satan", "bombsight", "ryan", "octavia", "a_train", "emberlynn_pinkle", "the_deep", "carmilla", "valentino", "mammon", "queen_maeve", "velvette", "fizz", "firecracker", "jack_from_jupiter", "vaggie", "translucent", "starlight", "millie", "loona", "stolas", "husk", "black_noir_2", "mothers_milk", "billy_butcher_temp_v", "black_noir_comics", "lucifer", "hughie", "lute", "swatto")
+CHARACTERS = ("black_noir", "homelander", "homelander_new", "kimiko", "web_weaver", "adam", "soldier_boy", "lamplighter", "cherri_bomb", "alastor", "frenchie", "moxxie", "asmodeus", "vox", "stormfront", "beelzebub", "billy_butcher", "blitzo", "satan", "bombsight", "ryan", "octavia", "a_train", "emberlynn_pinkle", "the_deep", "carmilla", "valentino", "mammon", "queen_maeve", "velvette", "fizz", "firecracker", "jack_from_jupiter", "vaggie", "translucent", "starlight", "millie", "loona", "stolas", "husk", "black_noir_2", "mothers_milk", "billy_butcher_temp_v", "black_noir_comics", "lucifer", "hughie", "lute", "swatto", "robert_vernon")
 
 
 def gen_characters():
@@ -456,6 +464,9 @@ def gen_spear_model():
     """Modelo da lanca (a textura spear.png e a enviada pelo usuario)."""
     write_json(f"{ASSETS}/models/item/spear.json",
                {"parent": "minecraft:item/handheld", "textures": {"layer0": f"{MOD}:item/spear"}})
+    for piece in ("helmet", "chestplate", "leggings", "boots"):
+        write_json(f"{ASSETS}/models/item/tek_knight_{piece}.json",
+                   {"parent": "minecraft:item/generated", "textures": {"layer0": f"{MOD}:item/tek_knight_{piece}"}})
     write_json(f"{ASSETS}/models/item/angelic_sword.json",
                {"parent": "minecraft:item/handheld", "textures": {"layer0": f"{MOD}:item/angelic_sword"}})
 

@@ -10,13 +10,16 @@ import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.projectile.AbstractHurtingProjectile;
+import net.minecraft.world.entity.projectile.ItemSupplier;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.Vec3;
 import org.joml.Vector3f;
 
 /** Meteoro vermelho do Stolas: cai do ceu, explode em area (20 de dano) sem destruir blocos. */
-public class MeteorEntity extends AbstractHurtingProjectile {
+public class MeteorEntity extends AbstractHurtingProjectile implements ItemSupplier {
     public static final float DAMAGE = 20.0F;
     private static final double RADIUS = 2.5D;
     private static final int MAX_AGE_TICKS = 120;
@@ -30,6 +33,12 @@ public class MeteorEntity extends AbstractHurtingProjectile {
         super(ModEntities.METEOR.get(), from.x, from.y, from.z, direction.x, direction.y, direction.z, level);
         setOwner(shooter);
         setDeltaMovement(direction.scale(1.3D));
+    }
+
+    /** O meteoro e renderizado como um bloco de magma. */
+    @Override
+    public ItemStack getItem() {
+        return new ItemStack(Items.MAGMA_BLOCK);
     }
 
     @Override

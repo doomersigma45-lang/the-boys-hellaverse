@@ -2,7 +2,12 @@ package com.hellaverse.client;
 
 import com.hellaverse.HellaverseMod;
 import com.hellaverse.item.GunItem;
+import com.hellaverse.item.TekKnightArmorItem;
+import com.hellaverse.net.FireTekMissilePacket;
+import com.hellaverse.net.ModNetwork;
+import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.Input;
+import net.minecraftforge.event.TickEvent;
 import net.minecraft.world.entity.player.Player;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.client.event.MovementInputUpdateEvent;
@@ -21,6 +26,20 @@ public final class ClientForgeEvents {
             Input input = event.getInput();
             input.leftImpulse *= 5.0F;
             input.forwardImpulse *= 5.0F;
+        }
+    }
+
+    /** Tecla R: dispara o missil da armadura Tek-Knight. */
+    @SubscribeEvent
+    public static void onClientTick(TickEvent.ClientTickEvent event) {
+        if (event.phase != TickEvent.Phase.END) {
+            return;
+        }
+        Minecraft mc = Minecraft.getInstance();
+        while (ModKeys.TEK_MISSILE.consumeClick()) {
+            if (mc.player != null && mc.screen == null && TekKnightArmorItem.isFullSet(mc.player)) {
+                ModNetwork.CHANNEL.sendToServer(new FireTekMissilePacket());
+            }
         }
     }
 }

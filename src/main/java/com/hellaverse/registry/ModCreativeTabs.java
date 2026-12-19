@@ -82,6 +82,10 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.GREAT_WIDE_WONDER_SPAWN_EGG.get());
                         output.accept(ModItems.ZESTIAL_SPAWN_EGG.get());
                         output.accept(ModItems.SHOCKWAVE_SPAWN_EGG.get());
+                        output.accept(ModItems.EAGLE_THE_ARCHER_SPAWN_EGG.get());
+                        output.accept(ModItems.STRIKER_SPAWN_EGG.get());
+                        output.accept(ModItems.CRIMSON_SPAWN_EGG.get());
+                        output.accept(ModItems.OH_FATHER_SPAWN_EGG.get());
                         output.accept(ModItems.TEK_KNIGHT_HELMET.get());
                         output.accept(ModItems.TEK_KNIGHT_CHESTPLATE.get());
                         output.accept(ModItems.TEK_KNIGHT_LEGGINGS.get());

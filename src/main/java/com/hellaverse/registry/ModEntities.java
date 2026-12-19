@@ -43,6 +43,10 @@ import com.hellaverse.entity.CherriBombEntity;
 import com.hellaverse.entity.FrenchieEntity;
 import com.hellaverse.entity.HomelanderEntity;
 import com.hellaverse.entity.HughieEntity;
+import com.hellaverse.entity.EagleTheArcherEntity;
+import com.hellaverse.entity.StrikerEntity;
+import com.hellaverse.entity.CrimsonEntity;
+import com.hellaverse.entity.OhFatherEntity;
 import com.hellaverse.entity.GreatWideWonderEntity;
 import com.hellaverse.entity.ZestialEntity;
 import com.hellaverse.entity.ShockwaveEntity;
@@ -438,6 +442,30 @@ public final class ModEntities {
                     .clientTrackingRange(16)
                     .build(HellaverseMod.MODID + ":shockwave"));
 
+    public static final RegistryObject<EntityType<EagleTheArcherEntity>> EAGLE_THE_ARCHER = ENTITY_TYPES.register("eagle_the_archer",
+            () -> EntityType.Builder.of(EagleTheArcherEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":eagle_the_archer"));
+
+    public static final RegistryObject<EntityType<StrikerEntity>> STRIKER = ENTITY_TYPES.register("striker",
+            () -> EntityType.Builder.of(StrikerEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":striker"));
+
+    public static final RegistryObject<EntityType<CrimsonEntity>> CRIMSON = ENTITY_TYPES.register("crimson",
+            () -> EntityType.Builder.of(CrimsonEntity::new, MobCategory.CREATURE)
+                    .sized(0.5F, 1.4F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":crimson"));
+
+    public static final RegistryObject<EntityType<OhFatherEntity>> OH_FATHER = ENTITY_TYPES.register("oh_father",
+            () -> EntityType.Builder.of(OhFatherEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":oh_father"));
+
     public static final RegistryObject<EntityType<CardEntity>> CARD = ENTITY_TYPES.register("card",
             () -> EntityType.Builder.<CardEntity>of(CardEntity::new, MobCategory.MISC)
                     .sized(0.5F, 0.5F)
@@ -518,6 +546,10 @@ public final class ModEntities {
         event.put(GREAT_WIDE_WONDER.get(), GreatWideWonderEntity.createAttributes().build());
         event.put(ZESTIAL.get(), ZestialEntity.createAttributes().build());
         event.put(SHOCKWAVE.get(), ShockwaveEntity.createAttributes().build());
+        event.put(EAGLE_THE_ARCHER.get(), EagleTheArcherEntity.createAttributes().build());
+        event.put(STRIKER.get(), StrikerEntity.createAttributes().build());
+        event.put(CRIMSON.get(), CrimsonEntity.createAttributes().build());
+        event.put(OH_FATHER.get(), OhFatherEntity.createAttributes().build());
         event.put(HUGHIE.get(), HughieEntity.createAttributes().build());
         event.put(LUTE.get(), LuteEntity.createAttributes().build());
         event.put(SWATTO.get(), SwattoEntity.createAttributes().build());

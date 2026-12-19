@@ -124,6 +124,14 @@ public final class ClientModEvents {
                 context -> new SimpleHumanoidRenderer<>(context, "zestial"));
         event.registerEntityRenderer(ModEntities.SHOCKWAVE.get(),
                 context -> new SimpleHumanoidRenderer<>(context, "shockwave", true));
+        event.registerEntityRenderer(ModEntities.EAGLE_THE_ARCHER.get(),
+                context -> new SimpleHumanoidRenderer<>(context, "eagle_the_archer"));
+        event.registerEntityRenderer(ModEntities.STRIKER.get(),
+                context -> new SimpleHumanoidRenderer<>(context, "striker", true));
+        event.registerEntityRenderer(ModEntities.CRIMSON.get(),
+                context -> new SimpleHumanoidRenderer<>(context, "crimson").withScale(0.78F));
+        event.registerEntityRenderer(ModEntities.OH_FATHER.get(),
+                context -> new SimpleHumanoidRenderer<>(context, "oh_father"));
         event.registerEntityRenderer(ModEntities.TEK_MISSILE.get(), context -> new ThrownItemRenderer<>(context, 1.5F, true));
         event.registerEntityRenderer(ModEntities.ROBERT_VERNON.get(),
                 context -> new SimpleHumanoidRenderer<>(context, "robert_vernon"));

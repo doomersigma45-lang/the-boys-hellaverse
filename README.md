@@ -335,6 +335,13 @@ O Minecraft limita a vida máxima a 1024. O mod aumenta esse limite (para 1.000.
 - **Zestial** (175 de vida, 13 de dano, neutro): escala paredes, invoca aranhas (2 por vez, até 6 vivas) e solta feixes verdes (10 de dano por pulso).
 - **Shockwave** (45 de vida, 6 de dano, neutro): efeito `speedster` do Compound V e corre muito rápido.
 
+## Eagle the Archer, Striker, Crimson e Oh Father
+
+- **Eagle the Archer** (35 de vida, neutro): arco e flecha, efeito `generic` (Compound V).
+- **Striker** (25 de vida, 6 de dano, neutro): AK-47 quando o oponente está perto (menos de 14 blocos), sniper quando está longe.
+- **Crimson** (14 de vida, neutro): revólver; mesma altura do Moxxie.
+- **Oh Father** (70 de vida, 10 de dano corpo a corpo, neutro): efeitos `generic` e `sonic_scream`; solta gritos sônicos (3 de dano, jogam longe, quebram vidro).
+
 ## Armas e munições
 
 Na aba criativa (e por receita de craft). Cada tiro gasta 1 munição do tipo da arma, que fica no inventário (ou na mão secundária). No criativo não gasta. Armas automáticas atiram enquanto o botão direito estiver pressionado.

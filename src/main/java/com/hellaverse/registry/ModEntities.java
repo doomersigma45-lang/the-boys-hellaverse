@@ -43,6 +43,9 @@ import com.hellaverse.entity.CherriBombEntity;
 import com.hellaverse.entity.FrenchieEntity;
 import com.hellaverse.entity.HomelanderEntity;
 import com.hellaverse.entity.HughieEntity;
+import com.hellaverse.entity.GreatWideWonderEntity;
+import com.hellaverse.entity.ZestialEntity;
+import com.hellaverse.entity.ShockwaveEntity;
 import com.hellaverse.entity.GunpowderEntity;
 import com.hellaverse.entity.CrimsonCountessEntity;
 import com.hellaverse.entity.EnergyBallEntity;
@@ -417,6 +420,24 @@ public final class ModEntities {
                     .clientTrackingRange(16)
                     .build(HellaverseMod.MODID + ":crimson_countess"));
 
+    public static final RegistryObject<EntityType<GreatWideWonderEntity>> GREAT_WIDE_WONDER = ENTITY_TYPES.register("great_wide_wonder",
+            () -> EntityType.Builder.of(GreatWideWonderEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":great_wide_wonder"));
+
+    public static final RegistryObject<EntityType<ZestialEntity>> ZESTIAL = ENTITY_TYPES.register("zestial",
+            () -> EntityType.Builder.of(ZestialEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":zestial"));
+
+    public static final RegistryObject<EntityType<ShockwaveEntity>> SHOCKWAVE = ENTITY_TYPES.register("shockwave",
+            () -> EntityType.Builder.of(ShockwaveEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":shockwave"));
+
     public static final RegistryObject<EntityType<CardEntity>> CARD = ENTITY_TYPES.register("card",
             () -> EntityType.Builder.<CardEntity>of(CardEntity::new, MobCategory.MISC)
                     .sized(0.5F, 0.5F)
@@ -494,6 +515,9 @@ public final class ModEntities {
         event.put(VASSAGO.get(), VassagoEntity.createAttributes().build());
         event.put(GUNPOWDER.get(), GunpowderEntity.createAttributes().build());
         event.put(CRIMSON_COUNTESS.get(), CrimsonCountessEntity.createAttributes().build());
+        event.put(GREAT_WIDE_WONDER.get(), GreatWideWonderEntity.createAttributes().build());
+        event.put(ZESTIAL.get(), ZestialEntity.createAttributes().build());
+        event.put(SHOCKWAVE.get(), ShockwaveEntity.createAttributes().build());
         event.put(HUGHIE.get(), HughieEntity.createAttributes().build());
         event.put(LUTE.get(), LuteEntity.createAttributes().build());
         event.put(SWATTO.get(), SwattoEntity.createAttributes().build());

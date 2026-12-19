@@ -329,6 +329,12 @@ O Minecraft limita a vida máxima a 1024. O mod aumenta esse limite (para 1.000.
 - **Gunpowder** (70 de vida, 9 de dano, neutro): atira de revólver com **aimlock** (efeito do Compound V): o tiro sempre atinge o oponente dele (o alvo atual). Para um jogador com o efeito `compound_v:aimlock`, o tiro atinge o ser vivo mais próximo de onde terminaria.
 - **Crimson Countess** (90 de vida, 30 de dano, neutra): voa (`creative_flight`) e solta bolas de energia explosivas (uma só ou rajada de 5).
 
+## Great Wide Wonder, Zestial e Shockwave
+
+- **Great Wide Wonder** (30 de vida, 5 de dano, neutra): voa (`creative_flight`).
+- **Zestial** (175 de vida, 13 de dano, neutro): escala paredes, invoca aranhas (2 por vez, até 6 vivas) e solta feixes verdes (10 de dano por pulso).
+- **Shockwave** (45 de vida, 6 de dano, neutro): efeito `speedster` do Compound V e corre muito rápido.
+
 ## Armas e munições
 
 Na aba criativa (e por receita de craft). Cada tiro gasta 1 munição do tipo da arma, que fica no inventário (ou na mão secundária). No criativo não gasta. Armas automáticas atiram enquanto o botão direito estiver pressionado.

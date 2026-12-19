@@ -43,6 +43,9 @@ import com.hellaverse.entity.CherriBombEntity;
 import com.hellaverse.entity.FrenchieEntity;
 import com.hellaverse.entity.HomelanderEntity;
 import com.hellaverse.entity.HughieEntity;
+import com.hellaverse.entity.GunpowderEntity;
+import com.hellaverse.entity.CrimsonCountessEntity;
+import com.hellaverse.entity.EnergyBallEntity;
 import com.hellaverse.entity.AndrealphusEntity;
 import com.hellaverse.entity.VassagoEntity;
 import com.hellaverse.entity.IceShardEntity;
@@ -395,6 +398,25 @@ public final class ModEntities {
                     .clientTrackingRange(16)
                     .build(HellaverseMod.MODID + ":vassago"));
 
+    public static final RegistryObject<EntityType<EnergyBallEntity>> ENERGY_BALL = ENTITY_TYPES.register("energy_ball",
+            () -> EntityType.Builder.<EnergyBallEntity>of(EnergyBallEntity::new, MobCategory.MISC)
+                    .sized(0.5F, 0.5F)
+                    .clientTrackingRange(4)
+                    .updateInterval(10)
+                    .build(HellaverseMod.MODID + ":energy_ball"));
+
+    public static final RegistryObject<EntityType<GunpowderEntity>> GUNPOWDER = ENTITY_TYPES.register("gunpowder",
+            () -> EntityType.Builder.of(GunpowderEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":gunpowder"));
+
+    public static final RegistryObject<EntityType<CrimsonCountessEntity>> CRIMSON_COUNTESS = ENTITY_TYPES.register("crimson_countess",
+            () -> EntityType.Builder.of(CrimsonCountessEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":crimson_countess"));
+
     public static final RegistryObject<EntityType<CardEntity>> CARD = ENTITY_TYPES.register("card",
             () -> EntityType.Builder.<CardEntity>of(CardEntity::new, MobCategory.MISC)
                     .sized(0.5F, 0.5F)
@@ -470,6 +492,8 @@ public final class ModEntities {
         event.put(ROBERT_VERNON.get(), RobertVernonEntity.createAttributes().build());
         event.put(ANDREALPHUS.get(), AndrealphusEntity.createAttributes().build());
         event.put(VASSAGO.get(), VassagoEntity.createAttributes().build());
+        event.put(GUNPOWDER.get(), GunpowderEntity.createAttributes().build());
+        event.put(CRIMSON_COUNTESS.get(), CrimsonCountessEntity.createAttributes().build());
         event.put(HUGHIE.get(), HughieEntity.createAttributes().build());
         event.put(LUTE.get(), LuteEntity.createAttributes().build());
         event.put(SWATTO.get(), SwattoEntity.createAttributes().build());

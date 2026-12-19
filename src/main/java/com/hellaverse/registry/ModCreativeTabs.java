@@ -77,6 +77,8 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.ROBERT_VERNON_SPAWN_EGG.get());
                         output.accept(ModItems.ANDREALPHUS_SPAWN_EGG.get());
                         output.accept(ModItems.VASSAGO_SPAWN_EGG.get());
+                        output.accept(ModItems.GUNPOWDER_SPAWN_EGG.get());
+                        output.accept(ModItems.CRIMSON_COUNTESS_SPAWN_EGG.get());
                         output.accept(ModItems.TEK_KNIGHT_HELMET.get());
                         output.accept(ModItems.TEK_KNIGHT_CHESTPLATE.get());
                         output.accept(ModItems.TEK_KNIGHT_LEGGINGS.get());

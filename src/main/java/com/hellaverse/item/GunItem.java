@@ -138,17 +138,44 @@ public class GunItem extends Item {
         AABB box = new AABB(from, end).inflate(1.0D);
         EntityHitResult entityHit = ProjectileUtil.getEntityHitResult(level, player, from, end, box,
                 e -> !e.isSpectator() && e.isPickable());
+        net.minecraft.world.entity.Entity victim = null;
         if (entityHit != null) {
             end = entityHit.getLocation();
-            var target = entityHit.getEntity();
-            target.invulnerableTime = 0; // permite tiros em sequencia
-            target.hurt(level.damageSources().thrown(player, player), stats.damage());
+            victim = entityHit.getEntity();
+        }
+        if (hasAimlock(player)) { // aimlock: o ser vivo mais proximo do projetil e sempre atingido
+            LivingEntity nearest = null;
+            double best = Double.MAX_VALUE;
+            for (LivingEntity e : level.getEntitiesOfClass(LivingEntity.class, new AABB(end, end).inflate(24.0D),
+                    e -> e != player && e.isAlive() && !e.isSpectator())) {
+                double d = e.getBoundingBox().getCenter().distanceToSqr(end);
+                if (d < best) {
+                    best = d;
+                    nearest = e;
+                }
+            }
+            if (nearest != null) {
+                victim = nearest;
+                end = nearest.getBoundingBox().getCenter();
+            }
+        }
+        if (victim != null) {
+            victim.invulnerableTime = 0; // permite tiros em sequencia
+            victim.hurt(level.damageSources().thrown(player, player), stats.damage());
         }
 
         drawTracer(level, from.add(dir.scale(1.2D)), end);
         level.sendParticles(ParticleTypes.CRIT, end.x, end.y, end.z, 3, 0.05D, 0.05D, 0.05D, 0.1D);
         Vec3 muzzle = from.add(dir.scale(0.9D));
         level.sendParticles(ParticleTypes.SMOKE, muzzle.x, muzzle.y - 0.1D, muzzle.z, 2, 0.03D, 0.03D, 0.03D, 0.01D);
+    }
+
+    private static boolean hasAimlock(LivingEntity shooter) {
+        if (shooter instanceof com.hellaverse.entity.GunpowderEntity) {
+            return true;
+        }
+        var effect = com.hellaverse.entity.PermanentEffects.lookup("compound_v", "aimlock");
+        return effect != null && shooter.hasEffect(effect);
     }
 
     private static void drawTracer(ServerLevel level, Vec3 from, Vec3 to) {

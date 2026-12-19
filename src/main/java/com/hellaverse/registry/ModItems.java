@@ -111,6 +111,10 @@ public final class ModItems {
             () -> new ForgeSpawnEggItem(ModEntities.ANDREALPHUS, 0x9FD8F5, 0x3A7BC8, new Item.Properties()));
     public static final RegistryObject<Item> VASSAGO_SPAWN_EGG = ITEMS.register("vassago_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.VASSAGO, 0xB5121B, 0xE8D0D0, new Item.Properties()));
+    public static final RegistryObject<Item> GUNPOWDER_SPAWN_EGG = ITEMS.register("gunpowder_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.GUNPOWDER, 0x3A3A3A, 0x8B1A1A, new Item.Properties()));
+    public static final RegistryObject<Item> CRIMSON_COUNTESS_SPAWN_EGG = ITEMS.register("crimson_countess_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.CRIMSON_COUNTESS, 0xC4141C, 0xF2D0C0, new Item.Properties()));
     public static final RegistryObject<Item> JACK_FROM_JUPITER_SPAWN_EGG = ITEMS.register("jack_from_jupiter_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.JACK_FROM_JUPITER, 0xE8651A, 0xB5121B, new Item.Properties()));
     public static final RegistryObject<Item> VAGGIE_SPAWN_EGG = ITEMS.register("vaggie_spawn_egg",

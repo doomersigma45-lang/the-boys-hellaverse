@@ -324,6 +324,11 @@ O Minecraft limita a vida máxima a 1024. O mod aumenta esse limite (para 1.000.
 - **Andrealphus** (300 de vida, 15 de dano, neutro): lança projéteis de gelo (um só ou um leque de 7) e feixes de gelo; tudo com a textura do bloco de gelo. Projéteis e feixes congelam o alvo por ~4 segundos (imobiliza).
 - **Vassago** (230 de vida, 30 de dano, neutro): solta feixes vermelhos (12 de dano por pulso).
 
+## Gunpowder e Crimson Countess
+
+- **Gunpowder** (70 de vida, 9 de dano, neutro): atira de revólver com **aimlock** (efeito do Compound V): o ser vivo mais próximo do ponto onde o tiro termina é sempre atingido. Esse aimlock vale para qualquer arma do mod usada por quem tiver o efeito `compound_v:aimlock`.
+- **Crimson Countess** (90 de vida, 30 de dano, neutra): voa (`creative_flight`) e solta bolas de energia explosivas (uma só ou rajada de 5).
+
 ## Armas e munições
 
 Na aba criativa (e por receita de craft). Cada tiro gasta 1 munição do tipo da arma, que fica no inventário (ou na mão secundária). No criativo não gasta. Armas automáticas atiram enquanto o botão direito estiver pressionado.

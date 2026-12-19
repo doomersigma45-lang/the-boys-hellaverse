@@ -326,7 +326,7 @@ O Minecraft limita a vida máxima a 1024. O mod aumenta esse limite (para 1.000.
 
 ## Gunpowder e Crimson Countess
 
-- **Gunpowder** (70 de vida, 9 de dano, neutro): atira de revólver com **aimlock** (efeito do Compound V): o ser vivo mais próximo do ponto onde o tiro termina é sempre atingido. Esse aimlock vale para qualquer arma do mod usada por quem tiver o efeito `compound_v:aimlock`.
+- **Gunpowder** (70 de vida, 9 de dano, neutro): atira de revólver com **aimlock** (efeito do Compound V): o tiro sempre atinge o oponente dele (o alvo atual). Para um jogador com o efeito `compound_v:aimlock`, o tiro atinge o ser vivo mais próximo de onde terminaria.
 - **Crimson Countess** (90 de vida, 30 de dano, neutra): voa (`creative_flight`) e solta bolas de energia explosivas (uma só ou rajada de 5).
 
 ## Armas e munições

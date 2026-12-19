@@ -143,7 +143,7 @@ public class GunItem extends Item {
             end = entityHit.getLocation();
             victim = entityHit.getEntity();
         }
-        if (hasAimlock(player)) { // aimlock: o ser vivo mais proximo do projetil e sempre atingido
+        if (hasAimlock(player)) { // aimlock: mob atinge o oponente; senao, o ser vivo mais proximo do projetil
             LivingEntity nearest = null;
             double best = Double.MAX_VALUE;
             for (LivingEntity e : level.getEntitiesOfClass(LivingEntity.class, new AABB(end, end).inflate(24.0D),
@@ -153,6 +153,10 @@ public class GunItem extends Item {
                     best = d;
                     nearest = e;
                 }
+            }
+            if (player instanceof net.minecraft.world.entity.Mob shooterMob && shooterMob.getTarget() != null
+                    && shooterMob.getTarget().isAlive()) {
+                nearest = shooterMob.getTarget(); // mob com aimlock: o tiro sempre atinge o oponente dele
             }
             if (nearest != null) {
                 victim = nearest;

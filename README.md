@@ -314,7 +314,7 @@ O Minecraft limita a vida máxima a 1024. O mod aumenta esse limite (para 1.000.
 
 ## Robert Vernon e a armadura Tek-Knight
 
-- **Robert Vernon** (20 de vida): neutro, abre portas. Em combate veste a armadura Tek-Knight (só os efeitos passivos: Força III, Haste V, Resistência III e imunidade a projéteis; ele não voa nem dispara mísseis). Ao morrer dropa a armadura completa, 5 blocos de esmeralda e 7 diamantes.
+- **Robert Vernon** (20 de vida): neutro, abre portas. Em combate veste a armadura Tek-Knight e recebe tudo o que ela dá (Força III, Haste V, Resistência III, imunidade a projéteis), voa em círculos acima do alvo com fogo nas costas, dispara mísseis (às vezes rajadas de 3) e mergulha para bater de perto (8 de dano base + Força III). Imune às próprias explosões. Ao morrer dropa a armadura completa, 5 blocos de esmeralda e 7 diamantes.
 - **Armadura Tek-Knight** (4 peças, ~3x a netherita; o jogo limita o atributo de armadura em 30): com o conjunto completo você voa como no criativo (partículas de fogo nas costas), ganha Força III, Haste V, Resistência III e fica imune a projéteis. Tecla **R** (configurável) dispara mísseis: 50 de dano + explosão 3x a de um creeper.
 - **Bombsight**: a explosão do salto agora é 12x maior (poder 36) — pode causar lag e destruição enorme.
 - **Meteoros do Stolas** agora são blocos de magma.

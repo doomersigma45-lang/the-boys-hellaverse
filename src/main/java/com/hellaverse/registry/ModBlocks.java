@@ -4,7 +4,10 @@ import com.hellaverse.HellaverseMod;
 import com.hellaverse.Ring;
 import java.util.EnumMap;
 import java.util.Map;
+import com.hellaverse.block.ElevatorPadBlock;
+import com.hellaverse.block.PresidentChairBlock;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraftforge.registries.DeferredRegister;
@@ -27,6 +30,19 @@ public final class ModBlocks {
                             .sound(SoundType.GRAVEL))));
         }
     }
+
+    public static final RegistryObject<Block> ELEVATOR_PAD = BLOCKS.register("elevator_pad",
+            () -> new ElevatorPadBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.METAL)
+                    .strength(3.0F, 6.0F)
+                    .sound(SoundType.METAL)));
+
+    public static final RegistryObject<Block> PRESIDENT_CHAIR = BLOCKS.register("president_chair",
+            () -> new PresidentChairBlock(BlockBehaviour.Properties.of()
+                    .mapColor(MapColor.COLOR_BROWN)
+                    .strength(2.0F, 3.0F)
+                    .noOcclusion()
+                    .sound(SoundType.WOOD)));
 
     private ModBlocks() {}
 }

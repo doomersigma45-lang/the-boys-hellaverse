@@ -41,6 +41,11 @@ public final class ModItems {
         }
     }
 
+    public static final RegistryObject<Item> ELEVATOR_PAD = ITEMS.register("elevator_pad",
+            () -> new BlockItem(ModBlocks.ELEVATOR_PAD.get(), new Item.Properties()));
+    public static final RegistryObject<Item> PRESIDENT_CHAIR = ITEMS.register("president_chair",
+            () -> new BlockItem(ModBlocks.PRESIDENT_CHAIR.get(), new Item.Properties()));
+
     public static final RegistryObject<Item> BLACK_NOIR_SPAWN_EGG = ITEMS.register("black_noir_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.BLACK_NOIR, 0x0B0B0F, 0x8E0F1C, new Item.Properties()));
 

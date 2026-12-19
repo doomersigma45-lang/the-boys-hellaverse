@@ -342,6 +342,12 @@ O Minecraft limita a vida máxima a 1024. O mod aumenta esse limite (para 1.000.
 - **Crimson** (14 de vida, neutro): revólver; mesma altura do Moxxie.
 - **Oh Father** (70 de vida, 10 de dano corpo a corpo, neutro): efeitos `generic` e `sonic_scream`; solta gritos sônicos (3 de dano, jogam longe, quebram vidro).
 
+## Estruturas (do Enhanced Compound V)
+
+- **Vought Facility** (77x207x78) e **Casa Branca** (67x36x53), importadas do mod Enhanced Compound V e adaptadas: aparecem na Superfície do Overworld (planícies, savana, deserto, etc.) e nas 8 dimensões do mod (tag `hellaverse:has_vought`).
+- Blocos novos: **Placa de Elevador** (`elevator_pad`: atravessável por baixo e sem dano de queda) e **Cadeira Presidencial** (`president_chair`).
+- Os supes das estruturas foram trocados pelos do nosso mod: Homelander, Black Noir, A-Train, The Deep, Soldier Boy, Ryan e Billy Butcher Temp-V. O baú secreto da Vought usa a loot table `hellaverse:chests/vought_secret`.
+
 ## Armas e munições
 
 Na aba criativa (e por receita de craft). Cada tiro gasta 1 munição do tipo da arma, que fica no inventário (ou na mão secundária). No criativo não gasta. Armas automáticas atiram enquanto o botão direito estiver pressionado.

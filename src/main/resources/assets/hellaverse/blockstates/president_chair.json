@@ -1,0 +1,1 @@
+{"variants": {"facing=north": {"model": "hellaverse:block/president_chair"}, "facing=south": {"model": "hellaverse:block/president_chair", "y": 180}, "facing=west": {"model": "hellaverse:block/president_chair", "y": 270}, "facing=east": {"model": "hellaverse:block/president_chair", "y": 90}}}

@@ -269,6 +269,10 @@ def gen_lang():
     for wid, (w_en, w_pt) in WEAPON_NAMES.items():
         en[f"item.{MOD}.{wid}"] = w_en
         pt[f"item.{MOD}.{wid}"] = w_pt
+    en[f"block.{MOD}.elevator_pad"] = "Elevator Pad"
+    pt[f"block.{MOD}.elevator_pad"] = "Placa de Elevador"
+    en[f"block.{MOD}.president_chair"] = "Presidential Chair"
+    pt[f"block.{MOD}.president_chair"] = "Cadeira Presidencial"
     en["key.hellaverse.tek_missile"] = "Tek-Knight missile"
     pt["key.hellaverse.tek_missile"] = "Míssil Tek-Knight"
     en["key.categories.hellaverse"] = "The Boys Hellaverse"

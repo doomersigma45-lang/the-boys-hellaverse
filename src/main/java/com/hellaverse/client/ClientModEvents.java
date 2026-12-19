@@ -108,6 +108,11 @@ public final class ClientModEvents {
         event.registerEntityRenderer(ModEntities.MOTHERS_MILK.get(),
                 context -> new SimpleHumanoidRenderer<>(context, "mothers_milk"));
         event.registerEntityRenderer(ModEntities.METEOR.get(), context -> new ThrownItemRenderer<>(context, 3.0F, true));
+        event.registerEntityRenderer(ModEntities.ICE_SHARD.get(), context -> new ThrownItemRenderer<>(context, 2.0F, true));
+        event.registerEntityRenderer(ModEntities.ANDREALPHUS.get(),
+                context -> new SimpleHumanoidRenderer<>(context, "andrealphus", true));
+        event.registerEntityRenderer(ModEntities.VASSAGO.get(),
+                context -> new SimpleHumanoidRenderer<>(context, "vassago"));
         event.registerEntityRenderer(ModEntities.TEK_MISSILE.get(), context -> new ThrownItemRenderer<>(context, 1.5F, true));
         event.registerEntityRenderer(ModEntities.ROBERT_VERNON.get(),
                 context -> new SimpleHumanoidRenderer<>(context, "robert_vernon"));

@@ -43,6 +43,9 @@ import com.hellaverse.entity.CherriBombEntity;
 import com.hellaverse.entity.FrenchieEntity;
 import com.hellaverse.entity.HomelanderEntity;
 import com.hellaverse.entity.HughieEntity;
+import com.hellaverse.entity.AndrealphusEntity;
+import com.hellaverse.entity.VassagoEntity;
+import com.hellaverse.entity.IceShardEntity;
 import com.hellaverse.entity.RobertVernonEntity;
 import com.hellaverse.entity.TekMissileEntity;
 import com.hellaverse.entity.LuciferEntity;
@@ -373,6 +376,25 @@ public final class ModEntities {
                     .clientTrackingRange(16)
                     .build(HellaverseMod.MODID + ":robert_vernon"));
 
+    public static final RegistryObject<EntityType<IceShardEntity>> ICE_SHARD = ENTITY_TYPES.register("ice_shard",
+            () -> EntityType.Builder.<IceShardEntity>of(IceShardEntity::new, MobCategory.MISC)
+                    .sized(0.5F, 0.5F)
+                    .clientTrackingRange(4)
+                    .updateInterval(10)
+                    .build(HellaverseMod.MODID + ":ice_shard"));
+
+    public static final RegistryObject<EntityType<AndrealphusEntity>> ANDREALPHUS = ENTITY_TYPES.register("andrealphus",
+            () -> EntityType.Builder.of(AndrealphusEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":andrealphus"));
+
+    public static final RegistryObject<EntityType<VassagoEntity>> VASSAGO = ENTITY_TYPES.register("vassago",
+            () -> EntityType.Builder.of(VassagoEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":vassago"));
+
     public static final RegistryObject<EntityType<CardEntity>> CARD = ENTITY_TYPES.register("card",
             () -> EntityType.Builder.<CardEntity>of(CardEntity::new, MobCategory.MISC)
                     .sized(0.5F, 0.5F)
@@ -446,6 +468,8 @@ public final class ModEntities {
         event.put(BLACK_NOIR_COMICS.get(), BlackNoirComicsEntity.createAttributes().build());
         event.put(LUCIFER.get(), LuciferEntity.createAttributes().build());
         event.put(ROBERT_VERNON.get(), RobertVernonEntity.createAttributes().build());
+        event.put(ANDREALPHUS.get(), AndrealphusEntity.createAttributes().build());
+        event.put(VASSAGO.get(), VassagoEntity.createAttributes().build());
         event.put(HUGHIE.get(), HughieEntity.createAttributes().build());
         event.put(LUTE.get(), LuteEntity.createAttributes().build());
         event.put(SWATTO.get(), SwattoEntity.createAttributes().build());

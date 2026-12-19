@@ -319,6 +319,11 @@ O Minecraft limita a vida máxima a 1024. O mod aumenta esse limite (para 1.000.
 - **Bombsight**: a explosão do salto agora é 12x maior (poder 36) — pode causar lag e destruição enorme.
 - **Meteoros do Stolas** agora são blocos de magma.
 
+## Andrealphus e Vassago
+
+- **Andrealphus** (300 de vida, 15 de dano, neutro): lança projéteis de gelo (um só ou um leque de 7) e feixes de gelo; tudo com a textura do bloco de gelo. Projéteis e feixes congelam o alvo por ~4 segundos (imobiliza).
+- **Vassago** (230 de vida, 30 de dano, neutro): solta feixes vermelhos (12 de dano por pulso).
+
 ## Armas e munições
 
 Na aba criativa (e por receita de craft). Cada tiro gasta 1 munição do tipo da arma, que fica no inventário (ou na mão secundária). No criativo não gasta. Armas automáticas atiram enquanto o botão direito estiver pressionado.

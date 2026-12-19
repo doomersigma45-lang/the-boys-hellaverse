@@ -107,6 +107,10 @@ public final class ModItems {
             () -> new TekKnightArmorItem(ArmorItem.Type.BOOTS));
     public static final RegistryObject<Item> ROBERT_VERNON_SPAWN_EGG = ITEMS.register("robert_vernon_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.ROBERT_VERNON, 0x101A67, 0x000003, new Item.Properties()));
+    public static final RegistryObject<Item> ANDREALPHUS_SPAWN_EGG = ITEMS.register("andrealphus_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.ANDREALPHUS, 0x9FD8F5, 0x3A7BC8, new Item.Properties()));
+    public static final RegistryObject<Item> VASSAGO_SPAWN_EGG = ITEMS.register("vassago_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.VASSAGO, 0xB5121B, 0xE8D0D0, new Item.Properties()));
     public static final RegistryObject<Item> JACK_FROM_JUPITER_SPAWN_EGG = ITEMS.register("jack_from_jupiter_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.JACK_FROM_JUPITER, 0xE8651A, 0xB5121B, new Item.Properties()));
     public static final RegistryObject<Item> VAGGIE_SPAWN_EGG = ITEMS.register("vaggie_spawn_egg",

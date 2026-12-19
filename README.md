@@ -348,6 +348,10 @@ O Minecraft limita a vida máxima a 1024. O mod aumenta esse limite (para 1.000.
 - Blocos novos: **Placa de Elevador** (`elevator_pad`: atravessável por baixo e sem dano de queda) e **Cadeira Presidencial** (`president_chair`).
 - Os supes das estruturas foram trocados pelos do nosso mod: Homelander, Black Noir, A-Train, The Deep, Soldier Boy, Ryan e Billy Butcher Temp-V. O baú secreto da Vought usa a loot table `hellaverse:chests/vought_secret`.
 
+## Super-humanos
+
+- **Superhuman** (35 a 50 de vida, 6 a 8 de dano, neutro): cada um nasce com uma das 40 skins, vida e dano sorteados e de 1 a 3 efeitos aleatórios do Compound V / Compound V Tweaks (só efeitos que fazem sentido em mobs). Só revida e **protege aldeões e golens**: ataca quem feriu um aldeão/golem ou monstros que miram neles.
+
 ## Armas e munições
 
 Na aba criativa (e por receita de craft). Cada tiro gasta 1 munição do tipo da arma, que fica no inventário (ou na mão secundária). No criativo não gasta. Armas automáticas atiram enquanto o botão direito estiver pressionado.

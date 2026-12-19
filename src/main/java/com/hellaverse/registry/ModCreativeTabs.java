@@ -77,6 +77,7 @@ public final class ModCreativeTabs {
                         output.accept(ModItems.ELEVATOR_PAD.get());
                         output.accept(ModItems.PRESIDENT_CHAIR.get());
                         output.accept(ModItems.ROBERT_VERNON_SPAWN_EGG.get());
+                        output.accept(ModItems.SUPERHUMAN_SPAWN_EGG.get());
                         output.accept(ModItems.ANDREALPHUS_SPAWN_EGG.get());
                         output.accept(ModItems.VASSAGO_SPAWN_EGG.get());
                         output.accept(ModItems.GUNPOWDER_SPAWN_EGG.get());

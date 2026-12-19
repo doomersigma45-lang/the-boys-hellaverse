@@ -132,6 +132,7 @@ public final class ClientModEvents {
                 context -> new SimpleHumanoidRenderer<>(context, "crimson").withScale(0.78F));
         event.registerEntityRenderer(ModEntities.OH_FATHER.get(),
                 context -> new SimpleHumanoidRenderer<>(context, "oh_father"));
+        event.registerEntityRenderer(ModEntities.SUPERHUMAN.get(), SuperhumanRenderer::new);
         event.registerEntityRenderer(ModEntities.TEK_MISSILE.get(), context -> new ThrownItemRenderer<>(context, 1.5F, true));
         event.registerEntityRenderer(ModEntities.ROBERT_VERNON.get(),
                 context -> new SimpleHumanoidRenderer<>(context, "robert_vernon"));

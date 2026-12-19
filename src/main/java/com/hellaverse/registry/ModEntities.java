@@ -43,6 +43,7 @@ import com.hellaverse.entity.CherriBombEntity;
 import com.hellaverse.entity.FrenchieEntity;
 import com.hellaverse.entity.HomelanderEntity;
 import com.hellaverse.entity.HughieEntity;
+import com.hellaverse.entity.SuperhumanEntity;
 import com.hellaverse.entity.EagleTheArcherEntity;
 import com.hellaverse.entity.StrikerEntity;
 import com.hellaverse.entity.CrimsonEntity;
@@ -466,6 +467,12 @@ public final class ModEntities {
                     .clientTrackingRange(16)
                     .build(HellaverseMod.MODID + ":oh_father"));
 
+    public static final RegistryObject<EntityType<SuperhumanEntity>> SUPERHUMAN = ENTITY_TYPES.register("superhuman",
+            () -> EntityType.Builder.of(SuperhumanEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":superhuman"));
+
     public static final RegistryObject<EntityType<CardEntity>> CARD = ENTITY_TYPES.register("card",
             () -> EntityType.Builder.<CardEntity>of(CardEntity::new, MobCategory.MISC)
                     .sized(0.5F, 0.5F)
@@ -550,6 +557,7 @@ public final class ModEntities {
         event.put(STRIKER.get(), StrikerEntity.createAttributes().build());
         event.put(CRIMSON.get(), CrimsonEntity.createAttributes().build());
         event.put(OH_FATHER.get(), OhFatherEntity.createAttributes().build());
+        event.put(SUPERHUMAN.get(), SuperhumanEntity.createAttributes().build());
         event.put(HUGHIE.get(), HughieEntity.createAttributes().build());
         event.put(LUTE.get(), LuteEntity.createAttributes().build());
         event.put(SWATTO.get(), SwattoEntity.createAttributes().build());

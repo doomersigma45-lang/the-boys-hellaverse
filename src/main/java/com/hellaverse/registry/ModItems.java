@@ -134,6 +134,8 @@ public final class ModItems {
             () -> new ForgeSpawnEggItem(ModEntities.CRIMSON, 0xBB464E, 0xF0E0E0, new Item.Properties()));
     public static final RegistryObject<Item> OH_FATHER_SPAWN_EGG = ITEMS.register("oh_father_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.OH_FATHER, 0x5C412B, 0xD8C8A8, new Item.Properties()));
+    public static final RegistryObject<Item> SUPERHUMAN_SPAWN_EGG = ITEMS.register("superhuman_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.SUPERHUMAN, 0x2D5BD0, 0xE03030, new Item.Properties()));
     public static final RegistryObject<Item> JACK_FROM_JUPITER_SPAWN_EGG = ITEMS.register("jack_from_jupiter_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.JACK_FROM_JUPITER, 0xE8651A, 0xB5121B, new Item.Properties()));
     public static final RegistryObject<Item> VAGGIE_SPAWN_EGG = ITEMS.register("vaggie_spawn_egg",

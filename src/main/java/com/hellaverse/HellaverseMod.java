@@ -23,6 +23,8 @@ public class HellaverseMod {
         ModItems.ITEMS.register(bus);
         ModEntities.ENTITY_TYPES.register(bus);
         ModFeatures.FEATURES.register(bus);
+        com.hellaverse.registry.ModStructures.STRUCTURE_TYPES.register(bus);
+        com.hellaverse.registry.ModStructures.PIECE_TYPES.register(bus);
         ModChunkGenerators.CHUNK_GENERATORS.register(bus);
         ModCreativeTabs.TABS.register(bus);
         bus.addListener((FMLCommonSetupEvent e) -> e.enqueueWork(ModNetwork::register));

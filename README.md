@@ -361,6 +361,13 @@ Todos neutros (só revidam) e com a skin sorteada ao nascer entre as dos zips.
 - **Imp** (15 de vida, 0,5 de dano, imune a fogo, menor que o jogador; 10 skins).
 - **Sinner** (20 de vida, 1,5 de dano; 7 skins).
 
+## Cidade
+
+- **Cidade** (`hellaverse:city`): estrutura procedural de 141x141 blocos, bem maior que uma vila: grade de 4x4 quarteirões com ruas asfaltadas, faixas, calçadas e postes de luz. Os quarteirões têm torres de apartamentos (com sacadas), arranha-céus de vidro (até 24 andares), prédios de tijolo, lojas com toldos, parques com fonte e árvores, praças com estátua e estacionamentos. Os prédios têm porta e escada de mão entre os andares.
+- Surge em **planícies, taigas e florestas** (tag `hellaverse:has_city`), só em terreno seco e razoavelmente plano (o terreno é nivelado).
+- Habitantes: muitos **humanos** (nas calçadas e parques) e alguns **super-humanos**.
+- Em ~70% das cidades há um marco do mod ao lado (Casa Branca ou Vought Facility). Essas duas estruturas não aparecem sozinhas perto de uma cidade.
+
 ## Armas e munições
 
 Na aba criativa (e por receita de craft). Cada tiro gasta 1 munição do tipo da arma, que fica no inventário (ou na mão secundária). No criativo não gasta. Armas automáticas atiram enquanto o botão direito estiver pressionado.

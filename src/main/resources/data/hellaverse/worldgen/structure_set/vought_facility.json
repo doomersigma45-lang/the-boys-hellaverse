@@ -9,6 +9,10 @@
     "type": "minecraft:random_spread",
     "spacing": 48,
     "separation": 18,
-    "salt": 874213659
+    "salt": 874213659,
+    "exclusion_zone": {
+      "other_set": "hellaverse:city",
+      "chunk_count": 12
+    }
   }
 }

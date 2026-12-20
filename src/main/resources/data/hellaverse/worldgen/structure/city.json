@@ -1,0 +1,7 @@
+{
+  "type": "hellaverse:city",
+  "biomes": "#hellaverse:has_city",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

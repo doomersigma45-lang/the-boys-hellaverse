@@ -136,6 +136,14 @@ public final class ModItems {
             () -> new ForgeSpawnEggItem(ModEntities.OH_FATHER, 0x5C412B, 0xD8C8A8, new Item.Properties()));
     public static final RegistryObject<Item> SUPERHUMAN_SPAWN_EGG = ITEMS.register("superhuman_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.SUPERHUMAN, 0x2D5BD0, 0xE03030, new Item.Properties()));
+    public static final RegistryObject<Item> HELLHOUND_SPAWN_EGG = ITEMS.register("hellhound_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.HELLHOUND, 0x3A1010, 0xFF4A1A, new Item.Properties()));
+    public static final RegistryObject<Item> HUMAN_SPAWN_EGG = ITEMS.register("human_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.HUMAN, 0x5B7FBF, 0xE0B890, new Item.Properties()));
+    public static final RegistryObject<Item> IMP_SPAWN_EGG = ITEMS.register("imp_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.IMP, 0x8C1B1B, 0xF0D8A0, new Item.Properties()));
+    public static final RegistryObject<Item> SINNER_SPAWN_EGG = ITEMS.register("sinner_spawn_egg",
+            () -> new ForgeSpawnEggItem(ModEntities.SINNER, 0x6A5A7A, 0xC0A070, new Item.Properties()));
     public static final RegistryObject<Item> JACK_FROM_JUPITER_SPAWN_EGG = ITEMS.register("jack_from_jupiter_spawn_egg",
             () -> new ForgeSpawnEggItem(ModEntities.JACK_FROM_JUPITER, 0xE8651A, 0xB5121B, new Item.Properties()));
     public static final RegistryObject<Item> VAGGIE_SPAWN_EGG = ITEMS.register("vaggie_spawn_egg",

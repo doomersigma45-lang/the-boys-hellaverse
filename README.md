@@ -352,6 +352,15 @@ O Minecraft limita a vida máxima a 1024. O mod aumenta esse limite (para 1.000.
 
 - **Superhuman** (35 a 50 de vida, 6 a 8 de dano, neutro): cada um nasce com uma das 40 skins, vida e dano sorteados e de 1 a 3 efeitos aleatórios do Compound V / Compound V Tweaks (só efeitos que fazem sentido em mobs). Só revida e **protege aldeões e golens**: ataca quem feriu um aldeão/golem ou monstros que miram neles.
 
+## Hellhound, Human, Imp e Sinner
+
+Todos neutros (só revidam) e com a skin sorteada ao nascer entre as dos zips.
+
+- **Hellhound** (25 de vida, 2 de dano, imune a fogo; 5 skins).
+- **Human** (20 de vida, 1 de dano; 14 skins): aleatoriamente comum, armado (revólver, uzi, AK-47, espada de ferro ou machado de pedra) ou comerciante (clique direito para trocar; ofertas aleatórias).
+- **Imp** (15 de vida, 0,5 de dano, imune a fogo, menor que o jogador; 10 skins).
+- **Sinner** (20 de vida, 1,5 de dano; 7 skins).
+
 ## Armas e munições
 
 Na aba criativa (e por receita de craft). Cada tiro gasta 1 munição do tipo da arma, que fica no inventário (ou na mão secundária). No criativo não gasta. Armas automáticas atiram enquanto o botão direito estiver pressionado.

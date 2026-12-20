@@ -43,6 +43,10 @@ import com.hellaverse.entity.CherriBombEntity;
 import com.hellaverse.entity.FrenchieEntity;
 import com.hellaverse.entity.HomelanderEntity;
 import com.hellaverse.entity.HughieEntity;
+import com.hellaverse.entity.HellhoundEntity;
+import com.hellaverse.entity.HumanEntity;
+import com.hellaverse.entity.ImpEntity;
+import com.hellaverse.entity.SinnerEntity;
 import com.hellaverse.entity.SuperhumanEntity;
 import com.hellaverse.entity.EagleTheArcherEntity;
 import com.hellaverse.entity.StrikerEntity;
@@ -473,6 +477,30 @@ public final class ModEntities {
                     .clientTrackingRange(16)
                     .build(HellaverseMod.MODID + ":superhuman"));
 
+    public static final RegistryObject<EntityType<HellhoundEntity>> HELLHOUND = ENTITY_TYPES.register("hellhound",
+            () -> EntityType.Builder.of(HellhoundEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":hellhound"));
+
+    public static final RegistryObject<EntityType<HumanEntity>> HUMAN = ENTITY_TYPES.register("human",
+            () -> EntityType.Builder.of(HumanEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":human"));
+
+    public static final RegistryObject<EntityType<ImpEntity>> IMP = ENTITY_TYPES.register("imp",
+            () -> EntityType.Builder.of(ImpEntity::new, MobCategory.CREATURE)
+                    .sized(0.5F, 1.4F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":imp"));
+
+    public static final RegistryObject<EntityType<SinnerEntity>> SINNER = ENTITY_TYPES.register("sinner",
+            () -> EntityType.Builder.of(SinnerEntity::new, MobCategory.CREATURE)
+                    .sized(0.6F, 1.8F)
+                    .clientTrackingRange(16)
+                    .build(HellaverseMod.MODID + ":sinner"));
+
     public static final RegistryObject<EntityType<CardEntity>> CARD = ENTITY_TYPES.register("card",
             () -> EntityType.Builder.<CardEntity>of(CardEntity::new, MobCategory.MISC)
                     .sized(0.5F, 0.5F)
@@ -558,6 +586,10 @@ public final class ModEntities {
         event.put(CRIMSON.get(), CrimsonEntity.createAttributes().build());
         event.put(OH_FATHER.get(), OhFatherEntity.createAttributes().build());
         event.put(SUPERHUMAN.get(), SuperhumanEntity.createAttributes().build());
+        event.put(HELLHOUND.get(), HellhoundEntity.createAttributes().build());
+        event.put(HUMAN.get(), HumanEntity.createAttributes().build());
+        event.put(IMP.get(), ImpEntity.createAttributes().build());
+        event.put(SINNER.get(), SinnerEntity.createAttributes().build());
         event.put(HUGHIE.get(), HughieEntity.createAttributes().build());
         event.put(LUTE.get(), LuteEntity.createAttributes().build());
         event.put(SWATTO.get(), SwattoEntity.createAttributes().build());

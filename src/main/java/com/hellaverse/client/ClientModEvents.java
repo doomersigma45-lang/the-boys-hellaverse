@@ -4,6 +4,10 @@ import com.hellaverse.HellaverseMod;
 import com.hellaverse.entity.MammonEntity;
 import com.hellaverse.entity.ValentinoEntity;
 import com.hellaverse.registry.ModEntities;
+import com.hellaverse.entity.HellhoundEntity;
+import com.hellaverse.entity.HumanEntity;
+import com.hellaverse.entity.ImpEntity;
+import com.hellaverse.entity.SinnerEntity;
 import net.minecraft.client.renderer.entity.NoopRenderer;
 import net.minecraft.client.renderer.entity.ThrownItemRenderer;
 import net.minecraftforge.api.distmarker.Dist;
@@ -133,6 +137,10 @@ public final class ClientModEvents {
         event.registerEntityRenderer(ModEntities.OH_FATHER.get(),
                 context -> new SimpleHumanoidRenderer<>(context, "oh_father"));
         event.registerEntityRenderer(ModEntities.SUPERHUMAN.get(), SuperhumanRenderer::new);
+        event.registerEntityRenderer(ModEntities.HELLHOUND.get(), context -> new VariantSkinRenderer<HellhoundEntity>(context));
+        event.registerEntityRenderer(ModEntities.HUMAN.get(), context -> new VariantSkinRenderer<HumanEntity>(context));
+        event.registerEntityRenderer(ModEntities.IMP.get(), context -> new VariantSkinRenderer<ImpEntity>(context).withScale(0.78F));
+        event.registerEntityRenderer(ModEntities.SINNER.get(), context -> new VariantSkinRenderer<SinnerEntity>(context));
         event.registerEntityRenderer(ModEntities.TEK_MISSILE.get(), context -> new ThrownItemRenderer<>(context, 1.5F, true));
         event.registerEntityRenderer(ModEntities.ROBERT_VERNON.get(),
                 context -> new SimpleHumanoidRenderer<>(context, "robert_vernon"));
